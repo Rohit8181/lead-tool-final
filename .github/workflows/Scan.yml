@@ -6,7 +6,7 @@ on:
         description: "Websites file ka naam (CSV ya Excel, repo me)"
         default: "websites.csv"
       min_score:
-        description: "HOT LEAD minimum score (aapke command prompt tool wala 65)"
+        description: "Score se HOT LEAD ka minimum (65). Box+mobile-nahi aur mobile-nahi wali leads iske alawa bhi aati hain"
         default: "65"
       box_only:
         description: "Sirf BOX style wali sites (False = box ke saath poori-width purani sites bhi)"
@@ -58,7 +58,10 @@ jobs:
       - name: Is computer ke hisse ki har site browser me kholkar check karo
         env:
           PYTHONUNBUFFERED: "1"
-          SKIP_SCREENSHOTS: "1"
+          # Agar repo Secret ANTHROPIC_API_KEY set hai to AI vision apne aap chalu (screenshots bhi); warna sirf naap
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
+          SKIP_SCREENSHOTS: ${{ secrets.ANTHROPIC_API_KEY != '' && '0' || '1' }}
           CONCURRENCY: "5"
           RETRY_COUNT: "1"
           RETRY_DELAY: "2"
@@ -87,7 +90,8 @@ jobs:
         with:
           path: shards
       - name: Results jodo, hot leads banao
-        run: python merge_and_publish.py --shards shards --prev final_all_results.csv --list "${{ inputs.csv_file }}" --min-score ${{ inputs.min_score }} ${{ inputs.box_only && '--box-only' || '' }} ${{ inputs.only_not_mobile && '--not-mobile-only' || '' }}
+        run: |
+          { echo '```'; python merge_and_publish.py --shards shards --prev final_all_results.csv --list "${{ inputs.csv_file }}" --min-score ${{ inputs.min_score }} ${{ inputs.box_only && '--box-only' || '' }} ${{ inputs.only_not_mobile && '--not-mobile-only' || '' }}; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Google Sheet update (naye add, duplicate replace, purani galat leads 'Removed' tab me)
         if: ${{ always() && inputs.push_sheet }}
         continue-on-error: true
