@@ -36,8 +36,14 @@ def measure_box_style(layout: dict, tech: dict):
     ratio = layout.get("content_ratio", 1.0)
     left = layout.get("left_margin_px", 0)
     right = layout.get("right_margin_px", 0)
-    lm, rm = left / vw, right / vw
     width = layout.get("content_width_px", 0)
+    # Side artwork / decoration (jaise alchem) poore content ko chauda dikha deti hai. Agar TEXT ka column
+    # sankra hai aur koi full-width photo/band nahi hai, to box text column se mapo.
+    tr = layout.get("text_ratio")
+    if (ratio > config.BOX_MAX_CONTENT_RATIO and tr and tr <= config.BOX_MAX_CONTENT_RATIO
+            and layout.get("full_width_media", 0) == 0 and layout.get("full_bleed_bands", 0) == 0):
+        ratio, left, right, width = tr, layout["text_left_px"], layout["text_right_px"], layout["text_width_px"]
+    lm, rm = left / vw, right / vw
 
     score = 0
     reasons = []

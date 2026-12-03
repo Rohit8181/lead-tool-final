@@ -16,13 +16,15 @@ Setup: apna Anthropic API key environment variable mein set karein:
 
 import base64
 import json
+import random
 import re
+import time
 
 import config
 
 try:
     import anthropic
-    _client = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY) if config.USE_AI_VISION else None
+    _client = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY, max_retries=4, timeout=90) if config.USE_AI_VISION else None
 except ImportError:
     _client = None
 
@@ -82,23 +84,29 @@ def analyze_screenshots(desktop_path: str, mobile_path: str, layout_note: str = 
         desktop_b64 = _image_to_base64(desktop_path)
         mobile_b64 = _image_to_base64(mobile_path)
 
-        response = _client.messages.create(
-            model=config.ANTHROPIC_MODEL,
-            max_tokens=1000,
-            messages=[
-                {
-                    "role": "user",
-                    "content": [
-                        {"type": "text", "text": "DESKTOP screenshot:"},
-                        {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": desktop_b64}},
-                        {"type": "text", "text": "MOBILE (390px) screenshot:"},
-                        {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": mobile_b64}},
-                        {"type": "text", "text": ("MEASURED FACTS from the real rendered page (trust these numbers): " + layout_note + "\n\n" if layout_note else "") + PROMPT},
-                    ],
-                }
-            ],
-        )
-
+        content = [
+            {"type": "text", "text": "DESKTOP screenshot:"},
+            {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": desktop_b64}},
+            {"type": "text", "text": "MOBILE (390px) screenshot:"},
+            {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": mobile_b64}},
+            {"type": "text", "text": ("MEASURED FACTS from the real rendered page (trust these numbers): "
+                                      + layout_note + "\n\n" if layout_note else "") + PROMPT},
+        ]
+        response = None
+        for attempt in range(4):
+            try:
+                response = _client.messages.create(
+                    model=config.ANTHROPIC_MODEL,
+                    max_tokens=1000,
+                    messages=[{"role": "user", "content": content}],
+                )
+                break
+            except Exception as e:  # noqa: BLE001
+                msg = str(e).lower()
+                if attempt < 3 and any(k in msg for k in ("429", "rate", "overload", "529", "503", "500", "timeout")):
+                    time.sleep(3 * (attempt + 1) + random.random() * 2)
+                    continue
+                raise
         raw_text = "".join(
             block.text for block in response.content if getattr(block, "type", "") == "text"
         )

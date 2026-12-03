@@ -69,7 +69,8 @@ USER_AGENT_MOBILE = (
 # --------------------------------------------------------------------
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 USE_AI_VISION = bool(ANTHROPIC_API_KEY)
-ANTHROPIC_MODEL = "claude-sonnet-5"
+# Model badalna ho to GitHub me repo Variable ANTHROPIC_MODEL set karo (jaise claude-sonnet-5-5 = zyada accurate, mehnga)
+ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
 
 # --------------------------------------------------------------------
 # SCORING WEIGHTS (spec ke exactly mutabik)

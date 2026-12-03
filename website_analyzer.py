@@ -76,25 +76,30 @@ async def _score_capture(url: str, capture: dict, partial: bool = False) -> dict
     layout = capture.get("layout_metrics")
     final_url = capture.get("final_url", url)
 
-    ai_result = None
-    if config.USE_AI_VISION and capture.get("desktop_screenshot_path") and capture.get("mobile_screenshot_path"):
-        ai_result = ai_vision.analyze_screenshots(
-            capture["desktop_screenshot_path"],
-            capture["mobile_screenshot_path"],
-            _layout_note(layout, final_url),
+    def _score(ai):
+        return scorer.compute_final_score(
+            tech=tech,
+            ai_result=ai,
+            overflow_ratio=capture.get("mobile_overflow_ratio"),
+            load_time_ms=capture.get("load_time_ms"),
+            resource_count=capture.get("resource_count"),
+            total_bytes=capture.get("total_bytes"),
+            had_screenshots=bool(capture.get("desktop_screenshot_path")) or config.SKIP_SCREENSHOTS,
+            layout=layout,
+            final_url=final_url,
         )
 
-    score_data = scorer.compute_final_score(
-        tech=tech,
-        ai_result=ai_result,
-        overflow_ratio=capture.get("mobile_overflow_ratio"),
-        load_time_ms=capture.get("load_time_ms"),
-        resource_count=capture.get("resource_count"),
-        total_bytes=capture.get("total_bytes"),
-        had_screenshots=bool(capture.get("desktop_screenshot_path")) or config.SKIP_SCREENSHOTS,
-        layout=layout,
-        final_url=final_url,
-    )
+    score_data = _score(None)                 # pehle sirf naap (free, tez)
+    clear_lead = (score_data.get("outdated_score") or 0) >= config.HOT_LEAD_MIN_SCORE or \
+                 (score_data.get("box_style") and not score_data.get("mobile_responsive"))
+    if (config.USE_AI_VISION and not clear_lead and capture.get("desktop_screenshot_path")
+            and capture.get("mobile_screenshot_path")):
+        # AI sirf unhi sites par jahan naap se faisla pakka nahi (paise bachte hain)
+        ai_result = await asyncio.to_thread(
+            ai_vision.analyze_screenshots,
+            capture["desktop_screenshot_path"], capture["mobile_screenshot_path"], _layout_note(layout, final_url))
+        if ai_result:
+            score_data = _score(ai_result)
 
     result = {
         "url": url,

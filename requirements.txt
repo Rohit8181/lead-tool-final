@@ -3,3 +3,4 @@ beautifulsoup4
 openpyxl
 gspread>=6.0
 google-auth
+anthropic

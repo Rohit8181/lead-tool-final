@@ -305,9 +305,10 @@ async def main_async():
         )
         return
 
-    if force_heuristic:
-        print("NOTE: --heuristic-only mode mein chal raha hai -- result "
-              "kam accurate honge kyunki AI vision disabled hai.\n")
+    if config.USE_AI_VISION:
+        print(f"AI vision ON (model: {config.ANTHROPIC_MODEL}) - sirf wahi sites AI ko dikhayi jaayengi jahan naap se faisla pakka nahi.\n")
+    elif force_heuristic:
+        print("NOTE: AI vision band hai -- sirf browser ke naap (box, mobile, text size...) se check ho raha hai.\n")
 
     if fresh_start:
         clear_previous_output(paths)

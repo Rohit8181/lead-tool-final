@@ -21,6 +21,27 @@ from playwright.async_api import TimeoutError as PlaywrightTimeoutError
 import config
 
 
+MOBILE_JS = r"""
+() => {
+  const iw = window.innerWidth; let R = 0, n = 0;
+  if (document.body) for (const el of document.body.querySelectorAll('*')) {
+    if (++n > 4000) break;
+    const cs = getComputedStyle(el);
+    if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed' || +cs.opacity === 0) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width < 8 || r.height < 8 || r.top > 3000 || r.left >= iw || r.right <= 0) continue;
+    const media = ['IMG','SVG','CANVAS','VIDEO','IFRAME'].includes(el.tagName.toUpperCase());
+    let txt = false;
+    for (const x of el.childNodes) if (x.nodeType === 3 && x.textContent.trim().length > 1) { txt = true; break; }
+    if (!media && !txt) continue;
+    let b = r.right;
+    if (txt && !media) { const g = document.createRange(); g.selectNodeContents(el); const q = g.getBoundingClientRect(); if (q.width > 0) b = q.right; }
+    R = Math.max(R, b);
+  }
+  return { iw: iw, sw: document.documentElement.scrollWidth, span: R };
+}
+"""
+
 LAYOUT_JS = r"""
 () => {
   const vw = document.documentElement.clientWidth || window.innerWidth;
@@ -31,6 +52,7 @@ LAYOUT_JS = r"""
   const canvasBg = document.body ? getComputedStyle(document.body).backgroundColor : '';
 
   let minL = Infinity, maxR = 0, counted = 0;
+  let tMinL = Infinity, tMaxR = 0, tCounted = 0, fullMedia = 0;
   const fontSamples = [];
   let totalText = 0, justText = 0;
   let imgOnlyLinks = 0, fullBleed = 0, bordered = 0, tableCount = 0;
@@ -57,6 +79,12 @@ LAYOUT_JS = r"""
         counted++;
       }
     }
+    if (own.length > 1 && cs.position !== 'fixed' && r.right > 0 && r.left < vw + 1) {
+      tMinL = Math.min(tMinL, Math.max(0, r.left));
+      tMaxR = Math.max(tMaxR, Math.min(vw, r.right));
+      tCounted++;
+    }
+    if (isMedia && r.width >= vw * 0.9 && r.height >= 40) fullMedia++;
     if (own.length > 0) {
       const fs = parseFloat(cs.fontSize);
       if (fs) {
@@ -99,6 +127,9 @@ LAYOUT_JS = r"""
     vw: vw,
     content_left: counted ? minL : null,
     content_right: counted ? maxR : null,
+    text_left: tCounted ? tMinL : null,
+    text_right: tCounted ? tMaxR : null,
+    full_width_media: fullMedia,
     counted_elements: counted,
     median_font_px: median,
     justified_ratio: totalText ? justText / totalText : 0,
@@ -150,6 +181,12 @@ async def _measure_layout(page) -> dict:
     raw["right_margin_px"] = round(vw - right_edge)
     raw["content_width_px"] = round(right_edge - left)
     raw["content_ratio"] = round((right_edge - left) / vw, 3) if vw else 1.0
+    tl, tr = raw.get("text_left"), raw.get("text_right")
+    if tl is not None and tr is not None and vw:
+        raw["text_left_px"] = round(tl)
+        raw["text_right_px"] = round(vw - tr)
+        raw["text_width_px"] = round(tr - tl)
+        raw["text_ratio"] = round((tr - tl) / vw, 3)
     return raw
 
 
@@ -229,9 +266,9 @@ async def capture_site(browser, url: str, screenshot_dir: str) -> dict:
         result["layout_metrics"] = await _measure_layout(page)
 
         if not config.SKIP_SCREENSHOTS:
-            desktop_path = os.path.join(screenshot_dir, f"{base_name}_desktop.png")
+            desktop_path = os.path.join(screenshot_dir, f"{base_name}_desktop.jpg")
             # Above-the-fold (1920x1080) -- exactly wahi jo visitor pehli nazar mein dekhta hai
-            await page.screenshot(path=desktop_path, full_page=False, timeout=15000)
+            await page.screenshot(path=desktop_path, type="jpeg", quality=70, full_page=False, timeout=15000)
             result["desktop_screenshot_path"] = desktop_path
 
         await context.close()
@@ -249,16 +286,16 @@ async def capture_site(browser, url: str, screenshot_dir: str) -> dict:
         await _goto(page, url)
 
         try:
-            scroll_width = await page.evaluate("document.documentElement.scrollWidth")
+            m = await page.evaluate(MOBILE_JS)
             viewport_width = config.MOBILE_VIEWPORT["width"]
-            overflow_ratio = scroll_width / viewport_width if viewport_width else 1.0
+            overflow_ratio = max(m["sw"], m["span"]) / viewport_width if viewport_width else 1.0
         except Exception:
             overflow_ratio = None
         result["mobile_overflow_ratio"] = overflow_ratio
 
         if not config.SKIP_SCREENSHOTS:
-            mobile_path = os.path.join(screenshot_dir, f"{base_name}_mobile.png")
-            await page.screenshot(path=mobile_path, full_page=False, timeout=15000)
+            mobile_path = os.path.join(screenshot_dir, f"{base_name}_mobile.jpg")
+            await page.screenshot(path=mobile_path, type="jpeg", quality=70, full_page=False, timeout=15000)
             result["mobile_screenshot_path"] = mobile_path
 
         await context.close()
