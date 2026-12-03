@@ -36,7 +36,9 @@ jobs:
           PY
       - name: Labelled sites chalao aur accuracy napo (Summary tab me dikhegi)
         env:
-          SKIP_SCREENSHOTS: "1"
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-haiku-5-5' }}
+          SKIP_SCREENSHOTS: ${{ secrets.ANTHROPIC_API_KEY != '' && '0' || '1' }}
           RETRY_COUNT: "1"
           RETRY_DELAY: "2"
         run: |
