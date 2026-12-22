@@ -1,9 +1,2046 @@
 url,status,reason
-http://celebrationhere.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://celebrationhere.com/
+http://viacomcareers.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to ""http://celebrationhere.com/"", waiting until ""domcontentloaded""
+  - navigating to ""http://viacomcareers.com/"", waiting until ""domcontentloaded""
 "
-https://mycleaninggenie.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mycleaninggenie.com/
+http://hyatt.com,BLOCKED,HTTP 403
+http://oracle.com,BLOCKED,HTTP 403
+http://stayhgi.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at https://stayhgi.com/
 Call log:
-  - navigating to ""https://mycleaninggenie.com/"", waiting until ""domcontentloaded""
+  - navigating to ""https://stayhgi.com/"", waiting until ""domcontentloaded""
+"
+http://columbia.edu,BLOCKED,HTTP 403
+http://clubcorp.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://clubcorp.com/"", waiting until ""domcontentloaded""
+"
+http://marriott.com,BLOCKED,HTTP 403
+http://rodanandfields.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://rodanandfields.com/"", waiting until ""domcontentloaded""
+"
+http://flemingssteakhouse.com,BLOCKED,HTTP 403
+http://bonefishgrill.com,BLOCKED,HTTP 403
+http://burgerim.com,BLOCKED,HTTP 403
+http://subway.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://subway.com/
+Call log:
+  - navigating to ""http://subway.com/"", waiting until ""domcontentloaded""
+"
+http://mcdonalds.com,BLOCKED,HTTP 403
+http://gfg-bakery.com,BLOCKED,HTTP 403
+http://chick-fil-a.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://chick-fil-a.com/
+Call log:
+  - navigating to ""http://chick-fil-a.com/"", waiting until ""domcontentloaded""
+"
+http://raymondjames.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://raymondjames.com/
+Call log:
+  - navigating to ""http://raymondjames.com/"", waiting until ""domcontentloaded""
+"
+http://tacobell.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://tacobell.com/"", waiting until ""domcontentloaded""
+"
+http://thgfranchise.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thgfranchise.com/
+Call log:
+  - navigating to ""http://thgfranchise.com/"", waiting until ""domcontentloaded""
+"
+http://ramracing.org,FAILED,HTTP 520
+http://greatdanecateringandevents.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://greatdanecateringandevents.com/
+Call log:
+  - navigating to ""http://greatdanecateringandevents.com/"", waiting until ""domcontentloaded""
+"
+http://murrrumbeenawinebar.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://murrrumbeenawinebar.com.au/
+Call log:
+  - navigating to ""http://murrrumbeenawinebar.com.au/"", waiting until ""domcontentloaded""
+"
+http://tierraantiguarealty.com,FAILED,"Page.goto: net::ERR_TOO_MANY_REDIRECTS at http://tierraantiguarealty.com/
+Call log:
+  - navigating to ""http://tierraantiguarealty.com/"", waiting until ""domcontentloaded""
+"
+http://southernbelle.com.cn,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at https://southernbelle.com.cn/
+Call log:
+  - navigating to ""https://southernbelle.com.cn/"", waiting until ""domcontentloaded""
+"
+http://brem-car.ch,FAILED,HTTP 500
+http://espressoroyale.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://espressoroyale.com/
+Call log:
+  - navigating to ""http://espressoroyale.com/"", waiting until ""domcontentloaded""
+"
+http://mobileconnectsystems.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mobileconnectsystems.com/
+Call log:
+  - navigating to ""http://mobileconnectsystems.com/"", waiting until ""domcontentloaded""
+"
+http://yolelefoods.com,FAILED,HTTP 404
+http://barterpay.ca,BLOCKED,HTTP 403
+http://sglbroadcast.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sglbroadcast.com/
+Call log:
+  - navigating to ""http://sglbroadcast.com/"", waiting until ""domcontentloaded""
+"
+http://magictoaster.dk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://magictoaster.dk/
+Call log:
+  - navigating to ""http://magictoaster.dk/"", waiting until ""domcontentloaded""
+"
+http://meltbarandgrilled.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://meltbarandgrilled.com/
+Call log:
+  - navigating to ""http://meltbarandgrilled.com/"", waiting until ""domcontentloaded""
+"
+http://the31club.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://the31club.com/
+Call log:
+  - navigating to ""http://the31club.com/"", waiting until ""domcontentloaded""
+"
+http://bubbasroadhouse.net,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://bubbasroadhouse.net/
+Call log:
+  - navigating to ""http://bubbasroadhouse.net/"", waiting until ""domcontentloaded""
+"
+http://sweetfroglouisville.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sweetfroglouisville.com/
+Call log:
+  - navigating to ""http://sweetfroglouisville.com/"", waiting until ""domcontentloaded""
+"
+http://hornygoatbrewing.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hornygoatbrewing.com/
+Call log:
+  - navigating to ""http://hornygoatbrewing.com/"", waiting until ""domcontentloaded""
+"
+http://uppercrustrecruiters.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://uppercrustrecruiters.com/
+Call log:
+  - navigating to ""http://uppercrustrecruiters.com/"", waiting until ""domcontentloaded""
+"
+http://88keyshouston.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://88keyshouston.com/
+Call log:
+  - navigating to ""http://88keyshouston.com/"", waiting until ""domcontentloaded""
+"
+http://teocali.com,BLOCKED,HTTP 403
+http://koji-mr.com,FAILED,HTTP 404
+http://expertin.fr,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://expertin.fr/
+Call log:
+  - navigating to ""http://expertin.fr/"", waiting until ""domcontentloaded""
+"
+http://barpatrol.net,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://barpatrol.net/
+Call log:
+  - navigating to ""http://barpatrol.net/"", waiting until ""domcontentloaded""
+"
+http://culinaria.ca,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://culinaria.ca/
+Call log:
+  - navigating to ""http://culinaria.ca/"", waiting until ""domcontentloaded""
+"
+http://marqueesteakhouse.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://marqueesteakhouse.com/
+Call log:
+  - navigating to ""http://marqueesteakhouse.com/"", waiting until ""domcontentloaded""
+"
+http://cocoloco.com.au,BLOCKED,HTTP 403
+http://leavoyrowe.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://leavoyrowe.com/
+Call log:
+  - navigating to ""http://leavoyrowe.com/"", waiting until ""domcontentloaded""
+"
+http://themilanopizzeria.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://themilanopizzeria.com/
+Call log:
+  - navigating to ""http://themilanopizzeria.com/"", waiting until ""domcontentloaded""
+"
+http://thecoffeehouse.tv,FAILED,HTTP 404
+http://billybaroos.com,FAILED,HTTP 404
+http://ten-01.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://ten-01.com/"", waiting until ""domcontentloaded""
+"
+http://mattysseafood.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://mattysseafood.com/"", waiting until ""domcontentloaded""
+"
+http://costavida.net,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://costavida.net/"", waiting until ""domcontentloaded""
+"
+http://tayloredeatz.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tayloredeatz.com/
+Call log:
+  - navigating to ""http://tayloredeatz.com/"", waiting until ""domcontentloaded""
+"
+http://wwforfood.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://wwforfood.com/
+Call log:
+  - navigating to ""https://wwforfood.com/"", waiting until ""domcontentloaded""
+"
+http://ultimatecsn.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ultimatecsn.com/
+Call log:
+  - navigating to ""http://ultimatecsn.com/"", waiting until ""domcontentloaded""
+"
+http://henkelna.com,FAILED,HTTP 400
+http://circus-london.co.uk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://circus-london.co.uk/
+Call log:
+  - navigating to ""http://circus-london.co.uk/"", waiting until ""domcontentloaded""
+"
+http://fly-the-coop.net,FAILED,HTTP 503
+http://fifthgroup.com,BLOCKED,HTTP 403
+http://stop-pizza.de,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://stop-pizza.de/
+Call log:
+  - navigating to ""http://stop-pizza.de/"", waiting until ""domcontentloaded""
+"
+http://uniformstore.biz,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://uniformstore.biz/
+Call log:
+  - navigating to ""http://uniformstore.biz/"", waiting until ""domcontentloaded""
+"
+http://luilui.com,BLOCKED,HTTP 403
+http://jemrestaurants.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://jemrestaurants.com/
+Call log:
+  - navigating to ""http://jemrestaurants.com/"", waiting until ""domcontentloaded""
+"
+http://giovannistrattoria.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://giovannistrattoria.com/
+Call log:
+  - navigating to ""http://giovannistrattoria.com/"", waiting until ""domcontentloaded""
+"
+http://dphnyc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://dphnyc.com/
+Call log:
+  - navigating to ""http://dphnyc.com/"", waiting until ""domcontentloaded""
+"
+http://hungrywedeliver.net,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hungrywedeliver.net/
+Call log:
+  - navigating to ""http://hungrywedeliver.net/"", waiting until ""domcontentloaded""
+"
+http://brodo.com,BLOCKED,HTTP 403
+http://carminesrestaurant.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://carminesrestaurant.com/"", waiting until ""domcontentloaded""
+"
+http://goldeneaglefoods.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://goldeneaglefoods.com/"", waiting until ""domcontentloaded""
+"
+http://argo.ai,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://argo.ai/
+Call log:
+  - navigating to ""http://argo.ai/"", waiting until ""domcontentloaded""
+"
+http://soerens.com,BLOCKED,HTTP 403
+http://upperdeckbarpa.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://upperdeckbarpa.com/
+Call log:
+  - navigating to ""http://upperdeckbarpa.com/"", waiting until ""domcontentloaded""
+"
+http://bwgstrategy.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://bwgstrategy.com/"", waiting until ""domcontentloaded""
+"
+http://laprovenceroseville.com,FAILED,"Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at http://laprovenceroseville.com/
+Call log:
+  - navigating to ""http://laprovenceroseville.com/"", waiting until ""domcontentloaded""
+"
+http://sushirrito.com,BLOCKED,HTTP 403
+http://villaroma.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://villaroma.com/"", waiting until ""domcontentloaded""
+"
+http://cypressgrill.net,BLOCKED,HTTP 403
+http://tempediner.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tempediner.com/
+Call log:
+  - navigating to ""http://tempediner.com/"", waiting until ""domcontentloaded""
+"
+http://magictreepubandeatery.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://magictreepubandeatery.com/"", waiting until ""domcontentloaded""
+"
+http://biscuit-belly.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://biscuit-belly.com/
+Call log:
+  - navigating to ""https://biscuit-belly.com/"", waiting until ""domcontentloaded""
+"
+http://primefundingsource.org,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://primefundingsource.org/
+Call log:
+  - navigating to ""http://primefundingsource.org/"", waiting until ""domcontentloaded""
+"
+http://fratellicucina.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fratellicucina.com/
+Call log:
+  - navigating to ""http://fratellicucina.com/"", waiting until ""domcontentloaded""
+"
+http://waterdogmobile.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://waterdogmobile.com/
+Call log:
+  - navigating to ""http://waterdogmobile.com/"", waiting until ""domcontentloaded""
+"
+http://oneofakindlockets.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://oneofakindlockets.com/
+Call log:
+  - navigating to ""http://oneofakindlockets.com/"", waiting until ""domcontentloaded""
+"
+http://piattopieno.com,FAILED,HTTP 503
+http://talkofthetowngrill.com,BLOCKED,HTTP 403
+http://ontherocks.biz,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ontherocks.biz/
+Call log:
+  - navigating to ""http://ontherocks.biz/"", waiting until ""domcontentloaded""
+"
+http://tkbrconsulting.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tkbrconsulting.com/
+Call log:
+  - navigating to ""http://tkbrconsulting.com/"", waiting until ""domcontentloaded""
+"
+http://farmbird.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://farmbird.com/"", waiting until ""domcontentloaded""
+"
+http://roopbd.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://roopbd.com/"", waiting until ""domcontentloaded""
+"
+http://closeme.co.uk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://closeme.co.uk/
+Call log:
+  - navigating to ""http://closeme.co.uk/"", waiting until ""domcontentloaded""
+"
+http://jerzeyssportsbartrenton.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://jerzeyssportsbartrenton.com/
+Call log:
+  - navigating to ""http://jerzeyssportsbartrenton.com/"", waiting until ""domcontentloaded""
+"
+http://graftlab.com,BLOCKED,HTTP 429
+http://panamanianadventure.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://panamanianadventure.com/
+Call log:
+  - navigating to ""http://panamanianadventure.com/"", waiting until ""domcontentloaded""
+"
+http://bkpizzeria.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://bkpizzeria.com/
+Call log:
+  - navigating to ""http://bkpizzeria.com/"", waiting until ""domcontentloaded""
+"
+http://macsseafood.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://macsseafood.com/
+Call log:
+  - navigating to ""http://macsseafood.com/"", waiting until ""domcontentloaded""
+"
+http://zincbistroaz.com,BLOCKED,HTTP 403
+http://sandwichspotandmore.com,FAILED,HTTP 404
+http://grainandberry.com,FAILED,HTTP 520
+http://hamptoninn.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at https://hamptoninn.com/
+Call log:
+  - navigating to ""https://hamptoninn.com/"", waiting until ""domcontentloaded""
+"
+http://wineexpertsllc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wineexpertsllc.com/
+Call log:
+  - navigating to ""http://wineexpertsllc.com/"", waiting until ""domcontentloaded""
+"
+http://idbs.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://idbs.com/
+Call log:
+  - navigating to ""http://idbs.com/"", waiting until ""domcontentloaded""
+"
+http://mediaspa.com,BLOCKED,HTTP 403
+http://bargosgrillandtap.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bargosgrillandtap.com/
+Call log:
+  - navigating to ""http://bargosgrillandtap.com/"", waiting until ""domcontentloaded""
+"
+http://therosegroup.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://therosegroup.com/
+Call log:
+  - navigating to ""http://therosegroup.com/"", waiting until ""domcontentloaded""
+"
+http://piccoloristorante.com,FAILED,HTTP 404
+http://wrigleymansionclub.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://wrigleymansionclub.com/"", waiting until ""domcontentloaded""
+"
+http://legendsamericangrill.com,BLOCKED,HTTP 403
+http://wpxenergy.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wpxenergy.com/
+Call log:
+  - navigating to ""http://wpxenergy.com/"", waiting until ""domcontentloaded""
+"
+http://thejuciery.no,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thejuciery.no/
+Call log:
+  - navigating to ""http://thejuciery.no/"", waiting until ""domcontentloaded""
+"
+http://cosecha.fi,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cosecha.fi/
+Call log:
+  - navigating to ""http://cosecha.fi/"", waiting until ""domcontentloaded""
+"
+http://lavazza.co.in,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lavazza.co.in/
+Call log:
+  - navigating to ""http://lavazza.co.in/"", waiting until ""domcontentloaded""
+"
+http://cheztj.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://cheztj.com/"", waiting until ""domcontentloaded""
+"
+http://thelincolncollegegroup.org,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://thelincolncollegegroup.org/"", waiting until ""domcontentloaded""
+"
+http://missthailandcuisine.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://missthailandcuisine.ca/
+Call log:
+  - navigating to ""http://missthailandcuisine.ca/"", waiting until ""domcontentloaded""
+"
+http://healthyfareforkids.com,FAILED,HTTP 522
+http://coffeead.es,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://coffeead.es/
+Call log:
+  - navigating to ""http://coffeead.es/"", waiting until ""domcontentloaded""
+"
+http://nelinashope.org,FAILED,HTTP 409
+http://cheznousaustin.com,BLOCKED,HTTP 403
+http://bouchonbistro.com,BLOCKED,HTTP 403
+http://thebarshift.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thebarshift.com/
+Call log:
+  - navigating to ""http://thebarshift.com/"", waiting until ""domcontentloaded""
+"
+http://prettysporty.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://prettysporty.com/
+Call log:
+  - navigating to ""http://prettysporty.com/"", waiting until ""domcontentloaded""
+"
+http://kortes.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://kortes.com.au/
+Call log:
+  - navigating to ""http://kortes.com.au/"", waiting until ""domcontentloaded""
+"
+http://cowfish.co,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cowfish.co/
+Call log:
+  - navigating to ""http://cowfish.co/"", waiting until ""domcontentloaded""
+"
+http://spoonscafe.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://spoonscafe.com/
+Call log:
+  - navigating to ""http://spoonscafe.com/"", waiting until ""domcontentloaded""
+"
+http://benchmarkrestaurant.com,FAILED,HTTP 503
+http://dustyscellar.com,BLOCKED,HTTP 403
+http://cafeamericanosrq.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cafeamericanosrq.com/
+Call log:
+  - navigating to ""http://cafeamericanosrq.com/"", waiting until ""domcontentloaded""
+"
+http://bluegreenvacations.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://bluegreenvacations.com/"", waiting until ""domcontentloaded""
+"
+http://salvatores.net,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://salvatores.net/
+Call log:
+  - navigating to ""http://salvatores.net/"", waiting until ""domcontentloaded""
+"
+http://vervesalon.net,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://vervesalon.net/
+Call log:
+  - navigating to ""http://vervesalon.net/"", waiting until ""domcontentloaded""
+"
+http://rtv.rs,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://rtv.rs/
+Call log:
+  - navigating to ""http://rtv.rs/"", waiting until ""domcontentloaded""
+"
+http://sambabrandsmanagement.com,BLOCKED,HTTP 403
+http://nerium.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nerium.com/
+Call log:
+  - navigating to ""http://nerium.com/"", waiting until ""domcontentloaded""
+"
+http://sagaftra.org,BLOCKED,HTTP 403
+http://bodybar.com,BLOCKED,HTTP 403
+http://pacom.mil,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pacom.mil/
+Call log:
+  - navigating to ""http://pacom.mil/"", waiting until ""domcontentloaded""
+"
+http://itsajavanation.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://itsajavanation.com/
+Call log:
+  - navigating to ""http://itsajavanation.com/"", waiting until ""domcontentloaded""
+"
+http://jonathansrestaurant.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://jonathansrestaurant.com/
+Call log:
+  - navigating to ""http://jonathansrestaurant.com/"", waiting until ""domcontentloaded""
+"
+http://gcserv.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gcserv.com/
+Call log:
+  - navigating to ""http://gcserv.com/"", waiting until ""domcontentloaded""
+"
+http://neapolitanexpress.com,FAILED,HTTP 404
+http://the-rose-and-crown.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://the-rose-and-crown.com/
+Call log:
+  - navigating to ""http://the-rose-and-crown.com/"", waiting until ""domcontentloaded""
+"
+http://mexicueny.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://mexicueny.com/"", waiting until ""domcontentloaded""
+"
+http://localtaco.com,FAILED,HTTP 404
+http://southernwine.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://southernwine.com/"", waiting until ""domcontentloaded""
+"
+http://sunsetslurps.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sunsetslurps.com/
+Call log:
+  - navigating to ""http://sunsetslurps.com/"", waiting until ""domcontentloaded""
+"
+http://loregrp.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://loregrp.com/
+Call log:
+  - navigating to ""https://loregrp.com/"", waiting until ""domcontentloaded""
+"
+http://countrycafelv.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://countrycafelv.com/
+Call log:
+  - navigating to ""http://countrycafelv.com/"", waiting until ""domcontentloaded""
+"
+http://southstburger.com,FAILED,HTTP 404
+http://millystavern.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://millystavern.com/
+Call log:
+  - navigating to ""http://millystavern.com/"", waiting until ""domcontentloaded""
+"
+http://ndm.net,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://ndm.net/
+Call log:
+  - navigating to ""http://ndm.net/"", waiting until ""domcontentloaded""
+"
+http://hungryducks.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hungryducks.com/
+Call log:
+  - navigating to ""http://hungryducks.com/"", waiting until ""domcontentloaded""
+"
+http://foxfiregrille.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://foxfiregrille.com/
+Call log:
+  - navigating to ""http://foxfiregrille.com/"", waiting until ""domcontentloaded""
+"
+http://sos.com.au,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://sos.com.au/"", waiting until ""domcontentloaded""
+"
+http://cateringbykatherine.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cateringbykatherine.com/
+Call log:
+  - navigating to ""http://cateringbykatherine.com/"", waiting until ""domcontentloaded""
+"
+http://anatomyofeverything.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://anatomyofeverything.com/
+Call log:
+  - navigating to ""http://anatomyofeverything.com/"", waiting until ""domcontentloaded""
+"
+http://crackerbarrel.com,BLOCKED,HTTP 429
+http://outback.com,BLOCKED,HTTP 403
+http://daonet.dk,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://daonet.dk/
+Call log:
+  - navigating to ""http://daonet.dk/"", waiting until ""domcontentloaded""
+"
+http://lgroup.com.br,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lgroup.com.br/
+Call log:
+  - navigating to ""http://lgroup.com.br/"", waiting until ""domcontentloaded""
+"
+http://gowaiter.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gowaiter.com/
+Call log:
+  - navigating to ""http://gowaiter.com/"", waiting until ""domcontentloaded""
+"
+http://ritacorp.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://ritacorp.com/
+Call log:
+  - navigating to ""http://ritacorp.com/"", waiting until ""domcontentloaded""
+"
+http://asiasf.com,FAILED,HTTP 404
+http://virginiahellierconsulting.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://virginiahellierconsulting.com.au/
+Call log:
+  - navigating to ""http://virginiahellierconsulting.com.au/"", waiting until ""domcontentloaded""
+"
+http://easyfinancial.com,BLOCKED,HTTP 403
+http://hubrestaurant.ca,BLOCKED,HTTP 403
+http://thethairest.com,BLOCKED,HTTP 403
+http://leakeandwatts.org,FAILED,HTTP 404
+http://fossilwinebar.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fossilwinebar.com/
+Call log:
+  - navigating to ""http://fossilwinebar.com/"", waiting until ""domcontentloaded""
+"
+http://reddbar.com,FAILED,HTTP 520
+http://corestaurant.org,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://corestaurant.org/
+Call log:
+  - navigating to ""http://corestaurant.org/"", waiting until ""domcontentloaded""
+"
+http://strider.ag,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://strider.ag/
+Call log:
+  - navigating to ""http://strider.ag/"", waiting until ""domcontentloaded""
+"
+http://local121.com,BLOCKED,HTTP 403
+http://agustinkitchen.com,BLOCKED,HTTP 401
+http://menumend.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://menumend.com/
+Call log:
+  - navigating to ""http://menumend.com/"", waiting until ""domcontentloaded""
+"
+http://terramomo.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://terramomo.com/"", waiting until ""domcontentloaded""
+"
+http://goldminefactory.com,BLOCKED,HTTP 403
+http://www.omegaouzeri.com,BLOCKED,HTTP 403
+http://dandylive.com,FAILED,HTTP 404
+http://thefarmhousebrewery.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thefarmhousebrewery.com/
+Call log:
+  - navigating to ""http://thefarmhousebrewery.com/"", waiting until ""domcontentloaded""
+"
+http://cucinait.nl,BLOCKED,HTTP 403
+http://theburgercellar.com,BLOCKED,HTTP 403
+http://springrollsnorthhills.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://springrollsnorthhills.com/
+Call log:
+  - navigating to ""http://springrollsnorthhills.com/"", waiting until ""domcontentloaded""
+"
+http://foodloop.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://foodloop.ca/
+Call log:
+  - navigating to ""http://foodloop.ca/"", waiting until ""domcontentloaded""
+"
+http://theoldyork.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://theoldyork.com/
+Call log:
+  - navigating to ""http://theoldyork.com/"", waiting until ""domcontentloaded""
+"
+http://farmers.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://farmers.com/"", waiting until ""domcontentloaded""
+"
+http://nobleculinary.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://nobleculinary.com/"", waiting until ""domcontentloaded""
+"
+http://toasttab.com,BLOCKED,HTTP 403
+http://southmainkitchen.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://southmainkitchen.com/
+Call log:
+  - navigating to ""http://southmainkitchen.com/"", waiting until ""domcontentloaded""
+"
+http://miamisubs.com,BLOCKED,HTTP 403
+http://brusroom.com,BLOCKED,HTTP 401
+http://saffronindianbistro.com,BLOCKED,HTTP 404
+http://kimson.com,FAILED,"Page.goto: net::ERR_TOO_MANY_REDIRECTS at http://kimson.com/
+Call log:
+  - navigating to ""http://kimson.com/"", waiting until ""domcontentloaded""
+"
+http://mtmc.edu,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mtmc.edu/
+Call log:
+  - navigating to ""http://mtmc.edu/"", waiting until ""domcontentloaded""
+"
+http://jerk312.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://jerk312.com/"", waiting until ""domcontentloaded""
+"
+http://gottsroadside.com,BLOCKED,HTTP 403
+http://gravitas.co,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://gravitas.co/"", waiting until ""domcontentloaded""
+"
+http://megurestaurants.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://megurestaurants.com/
+Call log:
+  - navigating to ""https://megurestaurants.com/"", waiting until ""domcontentloaded""
+"
+http://pericmarketing.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pericmarketing.com/
+Call log:
+  - navigating to ""http://pericmarketing.com/"", waiting until ""domcontentloaded""
+"
+http://ninoslongbeach.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ninoslongbeach.com/
+Call log:
+  - navigating to ""http://ninoslongbeach.com/"", waiting until ""domcontentloaded""
+"
+http://drivetraincreative.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://drivetraincreative.com/
+Call log:
+  - navigating to ""http://drivetraincreative.com/"", waiting until ""domcontentloaded""
+"
+http://locus144.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://locus144.com/
+Call log:
+  - navigating to ""https://locus144.com/"", waiting until ""domcontentloaded""
+"
+http://fratelli-shanghai.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fratelli-shanghai.com/
+Call log:
+  - navigating to ""http://fratelli-shanghai.com/"", waiting until ""domcontentloaded""
+"
+http://hellenicrepublic.com.au,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://hellenicrepublic.com.au/"", waiting until ""domcontentloaded""
+"
+http://greenbarndigital.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://greenbarndigital.com/
+Call log:
+  - navigating to ""http://greenbarndigital.com/"", waiting until ""domcontentloaded""
+"
+http://306bbq.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://306bbq.com/
+Call log:
+  - navigating to ""https://306bbq.com/"", waiting until ""domcontentloaded""
+"
+http://barnabys1.com,BLOCKED,HTTP 403
+http://marketdelmar.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://marketdelmar.com/
+Call log:
+  - navigating to ""http://marketdelmar.com/"", waiting until ""domcontentloaded""
+"
+http://thebluegrill.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thebluegrill.com/
+Call log:
+  - navigating to ""http://thebluegrill.com/"", waiting until ""domcontentloaded""
+"
+http://yumamifood.com,FAILED,"Page.goto: net::ERR_CONNECTION_RESET at http://yumamifood.com/
+Call log:
+  - navigating to ""http://yumamifood.com/"", waiting until ""domcontentloaded""
+"
+http://laveranda.ro,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://laveranda.ro/
+Call log:
+  - navigating to ""http://laveranda.ro/"", waiting until ""domcontentloaded""
+"
+http://johnnybruscosky.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://johnnybruscosky.com/
+Call log:
+  - navigating to ""http://johnnybruscosky.com/"", waiting until ""domcontentloaded""
+"
+http://stelladotfamily.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://stelladotfamily.com/"", waiting until ""domcontentloaded""
+"
+http://wursthall.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wursthall.com/
+Call log:
+  - navigating to ""http://wursthall.com/"", waiting until ""domcontentloaded""
+"
+http://thaikitchen.com.au,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://thaikitchen.com.au/"", waiting until ""domcontentloaded""
+"
+http://hampton.com,BLOCKED,HTTP 403
+http://scff.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://scff.com/
+Call log:
+  - navigating to ""http://scff.com/"", waiting until ""domcontentloaded""
+"
+http://pagepointbistro.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pagepointbistro.com/
+Call log:
+  - navigating to ""http://pagepointbistro.com/"", waiting until ""domcontentloaded""
+"
+http://carlsonrezidor.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""https://carlsonrezidor.com/"", waiting until ""domcontentloaded""
+"
+http://harveysfurniture.co.uk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://harveysfurniture.co.uk/
+Call log:
+  - navigating to ""http://harveysfurniture.co.uk/"", waiting until ""domcontentloaded""
+"
+http://trylunchbox.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://trylunchbox.com/
+Call log:
+  - navigating to ""http://trylunchbox.com/"", waiting until ""domcontentloaded""
+"
+http://mayflowerseafoodnc.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://mayflowerseafoodnc.com/"", waiting until ""domcontentloaded""
+"
+http://parker.com,BLOCKED,HTTP 403
+http://carrabba's.com,FAILED,"Page.goto: net::ERR_INVALID_URL at http://carrabba's.com/
+Call log:
+  - navigating to ""http://carrabba's.com/"", waiting until ""domcontentloaded""
+"
+http://brasseriebijslik.nl,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://brasseriebijslik.nl/
+Call log:
+  - navigating to ""http://brasseriebijslik.nl/"", waiting until ""domcontentloaded""
+"
+http://bluelinepizza.com,BLOCKED,HTTP 403
+http://bonubase.com,BLOCKED,HTTP 403
+http://thebridgeupland.com,FAILED,HTTP 404
+http://lmr.co.uk,BLOCKED,HTTP 403
+http://hanksrestaurants.com,BLOCKED,HTTP 403
+http://ardyn.nl,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ardyn.nl/
+Call log:
+  - navigating to ""http://ardyn.nl/"", waiting until ""domcontentloaded""
+"
+http://kubient.com,FAILED,HTTP 520
+http://cds4av.com,BLOCKED,HTTP 403
+http://exoticchocolatetasting.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://exoticchocolatetasting.com/
+Call log:
+  - navigating to ""http://exoticchocolatetasting.com/"", waiting until ""domcontentloaded""
+"
+http://italianculinaryfoundation.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://italianculinaryfoundation.com/
+Call log:
+  - navigating to ""http://italianculinaryfoundation.com/"", waiting until ""domcontentloaded""
+"
+http://moxproject.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://moxproject.com/"", waiting until ""domcontentloaded""
+"
+http://thelocalrepublic.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://thelocalrepublic.com/"", waiting until ""domcontentloaded""
+"
+http://shoprite.com,BLOCKED,HTTP 403
+http://theflossbar.com,FAILED,HTTP 404
+http://volterrarestaurant.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://volterrarestaurant.com/
+Call log:
+  - navigating to ""http://volterrarestaurant.com/"", waiting until ""domcontentloaded""
+"
+http://ez-corporation.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ez-corporation.com/
+Call log:
+  - navigating to ""http://ez-corporation.com/"", waiting until ""domcontentloaded""
+"
+http://adk.jp,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://adk.jp/
+Call log:
+  - navigating to ""http://adk.jp/"", waiting until ""domcontentloaded""
+"
+http://theonehousegroup.com,FAILED,"Page.goto: net::ERR_CONNECTION_RESET at https://theonehousegroup.com/
+Call log:
+  - navigating to ""https://theonehousegroup.com/"", waiting until ""domcontentloaded""
+"
+http://tableofcontents.me,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tableofcontents.me/
+Call log:
+  - navigating to ""http://tableofcontents.me/"", waiting until ""domcontentloaded""
+"
+http://primework.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://primework.com/"", waiting until ""domcontentloaded""
+"
+http://burwell-lifecoaching.net,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://burwell-lifecoaching.net/
+Call log:
+  - navigating to ""http://burwell-lifecoaching.net/"", waiting until ""domcontentloaded""
+"
+http://abcfire1.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://abcfire1.com/
+Call log:
+  - navigating to ""http://abcfire1.com/"", waiting until ""domcontentloaded""
+"
+http://amerawcanbistro.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://amerawcanbistro.com/
+Call log:
+  - navigating to ""https://amerawcanbistro.com/"", waiting until ""domcontentloaded""
+"
+http://mymidici.com,BLOCKED,HTTP 403
+http://tefoods.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://tefoods.com/"", waiting until ""domcontentloaded""
+"
+http://redhooklobster.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://redhooklobster.com/"", waiting until ""domcontentloaded""
+"
+http://frenchlaundry.com,BLOCKED,HTTP 403
+http://thegrounds.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thegrounds.ca/
+Call log:
+  - navigating to ""http://thegrounds.ca/"", waiting until ""domcontentloaded""
+"
+http://prato.be,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://prato.be/
+Call log:
+  - navigating to ""http://prato.be/"", waiting until ""domcontentloaded""
+"
+http://charlies.ie,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://charlies.ie/
+Call log:
+  - navigating to ""http://charlies.ie/"", waiting until ""domcontentloaded""
+"
+http://choice-sf.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://choice-sf.com/
+Call log:
+  - navigating to ""http://choice-sf.com/"", waiting until ""domcontentloaded""
+"
+http://batardtribeca.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://batardtribeca.com/"", waiting until ""domcontentloaded""
+"
+http://publichouseusa.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://publichouseusa.com/"", waiting until ""domcontentloaded""
+"
+http://thelandmarkinn.com,FAILED,HTTP 409
+http://l3hg.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://l3hg.com/
+Call log:
+  - navigating to ""http://l3hg.com/"", waiting until ""domcontentloaded""
+"
+http://beachhousegrill.com,BLOCKED,HTTP 403
+http://blumenterprises.com,BLOCKED,HTTP 403
+http://corerxpharma.com,BLOCKED,HTTP 403
+http://garydanko.com,FAILED,HTTP 500
+http://littlebeachboathouse.com.au,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://littlebeachboathouse.com.au/"", waiting until ""domcontentloaded""
+"
+http://footscrayarts.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://footscrayarts.com/"", waiting until ""domcontentloaded""
+"
+http://superchunk.me,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://superchunk.me/"", waiting until ""domcontentloaded""
+"
+http://blondery.com,FAILED,HTTP 404
+http://fullplatesys.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fullplatesys.com/
+Call log:
+  - navigating to ""http://fullplatesys.com/"", waiting until ""domcontentloaded""
+"
+http://flamestonegrill.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://flamestonegrill.com/"", waiting until ""domcontentloaded""
+"
+http://amaezingevents.com,FAILED,HTTP 404
+http://thegrilldelivery.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thegrilldelivery.com/
+Call log:
+  - navigating to ""http://thegrilldelivery.com/"", waiting until ""domcontentloaded""
+"
+http://cognitionx.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cognitionx.com/
+Call log:
+  - navigating to ""http://cognitionx.com/"", waiting until ""domcontentloaded""
+"
+http://commonrootscafe.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://commonrootscafe.com/
+Call log:
+  - navigating to ""https://commonrootscafe.com/"", waiting until ""domcontentloaded""
+"
+http://dutchgoose.net,BLOCKED,HTTP 403
+http://moonrakerrestaurant.com,BLOCKED,HTTP 403
+http://antoniospembrokepines.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://antoniospembrokepines.com/
+Call log:
+  - navigating to ""http://antoniospembrokepines.com/"", waiting until ""domcontentloaded""
+"
+http://raisingcanes.com,BLOCKED,HTTP 403
+http://cafelargorestaurant.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cafelargorestaurant.com/
+Call log:
+  - navigating to ""http://cafelargorestaurant.com/"", waiting until ""domcontentloaded""
+"
+http://pepinos.com.au,BLOCKED,HTTP 401
+http://peacetreecafe.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://peacetreecafe.com/
+Call log:
+  - navigating to ""http://peacetreecafe.com/"", waiting until ""domcontentloaded""
+"
+http://dvr-ltd.co.uk,FAILED,"Page.goto: net::ERR_ABORTED at http://dvr-ltd.co.uk/
+Call log:
+  - navigating to ""http://dvr-ltd.co.uk/"", waiting until ""domcontentloaded""
+"
+http://eatgusto.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://eatgusto.com/
+Call log:
+  - navigating to ""http://eatgusto.com/"", waiting until ""domcontentloaded""
+"
+http://manfrey.cl,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://manfrey.cl/
+Call log:
+  - navigating to ""http://manfrey.cl/"", waiting until ""domcontentloaded""
+"
+http://camasdina.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://camasdina.com/
+Call log:
+  - navigating to ""http://camasdina.com/"", waiting until ""domcontentloaded""
+"
+http://stationcafesancarlos.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://stationcafesancarlos.com/
+Call log:
+  - navigating to ""http://stationcafesancarlos.com/"", waiting until ""domcontentloaded""
+"
+http://cliffhouse.com,FAILED,HTTP 404
+http://musicflips.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://musicflips.com/
+Call log:
+  - navigating to ""http://musicflips.com/"", waiting until ""domcontentloaded""
+"
+http://waskomenterprises.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://waskomenterprises.com/
+Call log:
+  - navigating to ""http://waskomenterprises.com/"", waiting until ""domcontentloaded""
+"
+http://linchpinconsultants.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://linchpinconsultants.com/
+Call log:
+  - navigating to ""https://linchpinconsultants.com/"", waiting until ""domcontentloaded""
+"
+http://sandals.com,BLOCKED,HTTP 403
+http://flarestreet.om,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://flarestreet.om/
+Call log:
+  - navigating to ""http://flarestreet.om/"", waiting until ""domcontentloaded""
+"
+http://iconhospitalitygroup.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://iconhospitalitygroup.com.au/
+Call log:
+  - navigating to ""http://iconhospitalitygroup.com.au/"", waiting until ""domcontentloaded""
+"
+http://suviche.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://suviche.com/
+Call log:
+  - navigating to ""http://suviche.com/"", waiting until ""domcontentloaded""
+"
+http://armaninollp.com,BLOCKED,HTTP 403
+http://brownbagmarketing.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://brownbagmarketing.com/
+Call log:
+  - navigating to ""http://brownbagmarketing.com/"", waiting until ""domcontentloaded""
+"
+http://theenchiladas.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://theenchiladas.com/
+Call log:
+  - navigating to ""http://theenchiladas.com/"", waiting until ""domcontentloaded""
+"
+http://thechaya.com,FAILED,HTTP 404
+http://promanagement.ro,FAILED,HTTP 500
+http://kodiaksys.com,FAILED,HTTP 404
+http://saywowmarketing.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://saywowmarketing.com/
+Call log:
+  - navigating to ""http://saywowmarketing.com/"", waiting until ""domcontentloaded""
+"
+http://100pondbay.com,BLOCKED,HTTP 403
+http://monstersavings.com,BLOCKED,HTTP 403
+http://senior-dining.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://senior-dining.com/
+Call log:
+  - navigating to ""http://senior-dining.com/"", waiting until ""domcontentloaded""
+"
+http://whitlock.com,FAILED,HTTP 404
+http://cheyennemarketing.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://cheyennemarketing.com/
+Call log:
+  - navigating to ""https://cheyennemarketing.com/"", waiting until ""domcontentloaded""
+"
+http://bikinissportsbarandgrill.com,BLOCKED,HTTP 404
+http://provincesj.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://provincesj.com/
+Call log:
+  - navigating to ""http://provincesj.com/"", waiting until ""domcontentloaded""
+"
+http://grandvivewtaverngrille.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://grandvivewtaverngrille.com/
+Call log:
+  - navigating to ""http://grandvivewtaverngrille.com/"", waiting until ""domcontentloaded""
+"
+http://cannonservices.ca,FAILED,HTTP 520
+http://heritageranch.ca,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://heritageranch.ca/"", waiting until ""domcontentloaded""
+"
+http://myt3.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://myt3.com/"", waiting until ""domcontentloaded""
+"
+http://angieslist.com,BLOCKED,HTTP 403
+http://meridianmachinery.com,FAILED,"Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at http://meridianmachinery.com/
+Call log:
+  - navigating to ""http://meridianmachinery.com/"", waiting until ""domcontentloaded""
+"
+http://lockhartsmokehouse.com,BLOCKED,HTTP 403
+http://toasted.coffee,FAILED,HTTP 404
+http://wagas.com.cn,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wagas.com.cn/
+Call log:
+  - navigating to ""http://wagas.com.cn/"", waiting until ""domcontentloaded""
+"
+http://bluemoongrill.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://bluemoongrill.com/"", waiting until ""domcontentloaded""
+"
+http://santokugroup.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://santokugroup.com/
+Call log:
+  - navigating to ""http://santokugroup.com/"", waiting until ""domcontentloaded""
+"
+http://viaroma-ristorante.com,FAILED,HTTP 404
+http://panamajoesplace.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://panamajoesplace.com/
+Call log:
+  - navigating to ""http://panamajoesplace.com/"", waiting until ""domcontentloaded""
+"
+http://jebbys.com,FAILED,HTTP 409
+http://rouge.fr,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rouge.fr/
+Call log:
+  - navigating to ""http://rouge.fr/"", waiting until ""domcontentloaded""
+"
+http://robertospizzapassion.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://robertospizzapassion.com/
+Call log:
+  - navigating to ""http://robertospizzapassion.com/"", waiting until ""domcontentloaded""
+"
+http://sardinecan.com,BLOCKED,HTTP 404
+http://thelivingroom.co.uk,FAILED,HTTP 404
+http://theblackwallhitch.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://theblackwallhitch.com/"", waiting until ""domcontentloaded""
+"
+http://sociallyyoursinc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sociallyyoursinc.com/
+Call log:
+  - navigating to ""http://sociallyyoursinc.com/"", waiting until ""domcontentloaded""
+"
+http://marcofraschetti.it,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://marcofraschetti.it/
+Call log:
+  - navigating to ""http://marcofraschetti.it/"", waiting until ""domcontentloaded""
+"
+http://blankmason.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://blankmason.com/
+Call log:
+  - navigating to ""http://blankmason.com/"", waiting until ""domcontentloaded""
+"
+http://madebykin.co,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://madebykin.co/
+Call log:
+  - navigating to ""http://madebykin.co/"", waiting until ""domcontentloaded""
+"
+http://hampshireandleggecatering.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hampshireandleggecatering.com/
+Call log:
+  - navigating to ""http://hampshireandleggecatering.com/"", waiting until ""domcontentloaded""
+"
+http://thetidesrestaurant.net,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thetidesrestaurant.net/
+Call log:
+  - navigating to ""http://thetidesrestaurant.net/"", waiting until ""domcontentloaded""
+"
+http://espenterprisesinc.com,BLOCKED,HTTP 429
+http://fordsfishshack.com,FAILED,HTTP 520
+http://bluemarlincolumbia.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://bluemarlincolumbia.com/
+Call log:
+  - navigating to ""http://bluemarlincolumbia.com/"", waiting until ""domcontentloaded""
+"
+http://marwahagroup.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://marwahagroup.com/
+Call log:
+  - navigating to ""https://marwahagroup.com/"", waiting until ""domcontentloaded""
+"
+http://legaragebaltimore.com,BLOCKED,HTTP 403
+http://cityrestaurantsupply.com,BLOCKED,HTTP 403
+http://taylormidwest.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://taylormidwest.com/
+Call log:
+  - navigating to ""http://taylormidwest.com/"", waiting until ""domcontentloaded""
+"
+http://aintlifegrandinvestments.com,FAILED,HTTP 404
+http://fralo's.com,FAILED,"Page.goto: net::ERR_INVALID_URL at http://fralo's.com/
+Call log:
+  - navigating to ""http://fralo's.com/"", waiting until ""domcontentloaded""
+"
+http://abarabove.com,BLOCKED,HTTP 403
+http://coastalkitchenseattle.com,FAILED,HTTP 404
+http://tonyspizzapalaceri.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tonyspizzapalaceri.com/
+Call log:
+  - navigating to ""http://tonyspizzapalaceri.com/"", waiting until ""domcontentloaded""
+"
+http://steveskitchencafe.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://steveskitchencafe.com/
+Call log:
+  - navigating to ""http://steveskitchencafe.com/"", waiting until ""domcontentloaded""
+"
+http://kogibbq.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://kogibbq.com/
+Call log:
+  - navigating to ""http://kogibbq.com/"", waiting until ""domcontentloaded""
+"
+http://housepizzeria.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://housepizzeria.com/
+Call log:
+  - navigating to ""http://housepizzeria.com/"", waiting until ""domcontentloaded""
+"
+http://lionar.com,FAILED,HTTP 522
+http://farmcp.com,BLOCKED,HTTP 403
+http://calabriacucina.co.uk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://calabriacucina.co.uk/
+Call log:
+  - navigating to ""http://calabriacucina.co.uk/"", waiting until ""domcontentloaded""
+"
+http://thefranchiseco.gr,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://thefranchiseco.gr/
+Call log:
+  - navigating to ""http://thefranchiseco.gr/"", waiting until ""domcontentloaded""
+"
+http://firstandvine.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://firstandvine.ca/
+Call log:
+  - navigating to ""http://firstandvine.ca/"", waiting until ""domcontentloaded""
+"
+http://mediterraneancookery.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mediterraneancookery.ca/
+Call log:
+  - navigating to ""http://mediterraneancookery.ca/"", waiting until ""domcontentloaded""
+"
+http://batangamedia.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://batangamedia.com/"", waiting until ""domcontentloaded""
+"
+http://pizzaville.com.br,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pizzaville.com.br/
+Call log:
+  - navigating to ""http://pizzaville.com.br/"", waiting until ""domcontentloaded""
+"
+http://nationalrestaurantconsultants.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://nationalrestaurantconsultants.com/
+Call log:
+  - navigating to ""http://nationalrestaurantconsultants.com/"", waiting until ""domcontentloaded""
+"
+http://www.salesforce.com,BLOCKED,HTTP 403
+http://elnibblenook.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://elnibblenook.com/"", waiting until ""domcontentloaded""
+"
+http://foodapalooza.net,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://foodapalooza.net/"", waiting until ""domcontentloaded""
+"
+http://ups.com,FAILED,"Page.goto: Download is starting
+Call log:
+  - navigating to ""http://ups.com/"", waiting until ""domcontentloaded""
+"
+http://fortifystaffing.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fortifystaffing.com/
+Call log:
+  - navigating to ""http://fortifystaffing.com/"", waiting until ""domcontentloaded""
+"
+http://solidsourcerealtyga.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://solidsourcerealtyga.com/
+Call log:
+  - navigating to ""http://solidsourcerealtyga.com/"", waiting until ""domcontentloaded""
+"
+http://casamayagrill.com,BLOCKED,HTTP 403
+http://theblueboca.com,BLOCKED,HTTP 403
+http://cafeunderwood.com,FAILED,"Page.goto: net::ERR_TOO_MANY_REDIRECTS at http://cafeunderwood.com/
+Call log:
+  - navigating to ""http://cafeunderwood.com/"", waiting until ""domcontentloaded""
+"
+http://microchip.com,BLOCKED,HTTP 403
+http://neighborhoodcafels.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://neighborhoodcafels.com/
+Call log:
+  - navigating to ""http://neighborhoodcafels.com/"", waiting until ""domcontentloaded""
+"
+http://manhattanstoleodo.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://manhattanstoleodo.com/
+Call log:
+  - navigating to ""http://manhattanstoleodo.com/"", waiting until ""domcontentloaded""
+"
+http://fujishrewsbury.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://fujishrewsbury.com/
+Call log:
+  - navigating to ""http://fujishrewsbury.com/"", waiting until ""domcontentloaded""
+"
+http://foodworld.in,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://foodworld.in/
+Call log:
+  - navigating to ""http://foodworld.in/"", waiting until ""domcontentloaded""
+"
+http://bestfood.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://bestfood.com/
+Call log:
+  - navigating to ""http://bestfood.com/"", waiting until ""domcontentloaded""
+"
+http://orderdantespizza.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://orderdantespizza.com/
+Call log:
+  - navigating to ""http://orderdantespizza.com/"", waiting until ""domcontentloaded""
+"
+http://coffeeatthepoint.com,FAILED,HTTP 404
+http://soleburytrout.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://soleburytrout.com/
+Call log:
+  - navigating to ""http://soleburytrout.com/"", waiting until ""domcontentloaded""
+"
+http://thebeantreecafe.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thebeantreecafe.com/
+Call log:
+  - navigating to ""http://thebeantreecafe.com/"", waiting until ""domcontentloaded""
+"
+http://nba-ttc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nba-ttc.com/
+Call log:
+  - navigating to ""http://nba-ttc.com/"", waiting until ""domcontentloaded""
+"
+http://absoluteculinary.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://absoluteculinary.com/
+Call log:
+  - navigating to ""http://absoluteculinary.com/"", waiting until ""domcontentloaded""
+"
+http://tastebollywood.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at http://tastebollywood.com/
+Call log:
+  - navigating to ""http://tastebollywood.com/"", waiting until ""domcontentloaded""
+"
+http://hydrateivbar.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://hydrateivbar.com/
+Call log:
+  - navigating to ""http://hydrateivbar.com/"", waiting until ""domcontentloaded""
+"
+http://palacemensclubcc.com,FAILED,HTTP 404
+http://gutenparts.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://gutenparts.com/"", waiting until ""domcontentloaded""
+"
+http://galleryrestaurantandbar.co.uk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://galleryrestaurantandbar.co.uk/
+Call log:
+  - navigating to ""http://galleryrestaurantandbar.co.uk/"", waiting until ""domcontentloaded""
+"
+http://letsgetdizzi.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://letsgetdizzi.com/
+Call log:
+  - navigating to ""http://letsgetdizzi.com/"", waiting until ""domcontentloaded""
+"
+http://thecerealbowl.com,BLOCKED,HTTP 403
+http://attendance2.com,FAILED,HTTP 500
+http://spur.co.za,BLOCKED,HTTP 403
+http://juniper.net,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://juniper.net/"", waiting until ""domcontentloaded""
+"
+http://thewhiteswanlondon.com,FAILED,HTTP 404
+http://maddashpizza.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://maddashpizza.com/
+Call log:
+  - navigating to ""https://maddashpizza.com/"", waiting until ""domcontentloaded""
+"
+http://slaters5050.com,BLOCKED,HTTP 403
+http://originalpancakehousedallas.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://originalpancakehousedallas.com/
+Call log:
+  - navigating to ""https://originalpancakehousedallas.com/"", waiting until ""domcontentloaded""
+"
+http://autumnsplacecatering.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://autumnsplacecatering.com/
+Call log:
+  - navigating to ""http://autumnsplacecatering.com/"", waiting until ""domcontentloaded""
+"
+http://baccodenver.com,BLOCKED,HTTP 403
+http://rriowa.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rriowa.com/
+Call log:
+  - navigating to ""http://rriowa.com/"", waiting until ""domcontentloaded""
+"
+http://cara.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cara.com/
+Call log:
+  - navigating to ""http://cara.com/"", waiting until ""domcontentloaded""
+"
+http://your-rep.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://your-rep.com/"", waiting until ""domcontentloaded""
+"
+http://dhd10.org,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://dhd10.org/
+Call log:
+  - navigating to ""http://dhd10.org/"", waiting until ""domcontentloaded""
+"
+http://foodbevrx.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://foodbevrx.com/
+Call log:
+  - navigating to ""http://foodbevrx.com/"", waiting until ""domcontentloaded""
+"
+http://adrinkablegarden.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://adrinkablegarden.com/
+Call log:
+  - navigating to ""http://adrinkablegarden.com/"", waiting until ""domcontentloaded""
+"
+http://heihotels.com,BLOCKED,HTTP 403
+http://robkraftinc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://robkraftinc.com/
+Call log:
+  - navigating to ""http://robkraftinc.com/"", waiting until ""domcontentloaded""
+"
+http://mycoffeeworks.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mycoffeeworks.com/
+Call log:
+  - navigating to ""http://mycoffeeworks.com/"", waiting until ""domcontentloaded""
+"
+http://pizzaparadise.com,FAILED,"Page.goto: net::ERR_CONNECTION_RESET at https://pizzaparadise.com/
+Call log:
+  - navigating to ""https://pizzaparadise.com/"", waiting until ""domcontentloaded""
+"
+http://brotherjohnsbbq.com,FAILED,HTTP 520
+http://applebees.com,BLOCKED,HTTP 403
+http://bofaml.com,BLOCKED,HTTP 403
+http://masalagrillandbar.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://masalagrillandbar.com/
+Call log:
+  - navigating to ""http://masalagrillandbar.com/"", waiting until ""domcontentloaded""
+"
+http://charliegraingers.com,BLOCKED,HTTP 403
+http://recipe4success.org,BLOCKED,HTTP 403
+http://bestbuycanadaltd.ca,FAILED,HTTP 404
+http://porcinilouisville.com,FAILED,HTTP 404
+http://echelonmanagement.com,FAILED,HTTP 409
+http://efesturkishcuisin.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://efesturkishcuisin.com/
+Call log:
+  - navigating to ""http://efesturkishcuisin.com/"", waiting until ""domcontentloaded""
+"
+http://laurieclarkecakes.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://laurieclarkecakes.com/
+Call log:
+  - navigating to ""http://laurieclarkecakes.com/"", waiting until ""domcontentloaded""
+"
+http://hcleaningsolutions.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://hcleaningsolutions.com/
+Call log:
+  - navigating to ""http://hcleaningsolutions.com/"", waiting until ""domcontentloaded""
+"
+http://lb.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://lb.com/"", waiting until ""domcontentloaded""
+"
+http://pizzanova.com,BLOCKED,HTTP 403
+http://athingforchocolate.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://athingforchocolate.ca/
+Call log:
+  - navigating to ""http://athingforchocolate.ca/"", waiting until ""domcontentloaded""
+"
+http://iiglobal.net,FAILED,HTTP 404
+http://bearsplacebar.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bearsplacebar.com/
+Call log:
+  - navigating to ""http://bearsplacebar.com/"", waiting until ""domcontentloaded""
+"
+http://cherrytree.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://cherrytree.com/
+Call log:
+  - navigating to ""http://cherrytree.com/"", waiting until ""domcontentloaded""
+"
+http://csei.org.cn,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://csei.org.cn/
+Call log:
+  - navigating to ""http://csei.org.cn/"", waiting until ""domcontentloaded""
+"
+http://franksndawgs.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://franksndawgs.com/"", waiting until ""domcontentloaded""
+"
+http://viavitacafe.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://viavitacafe.com/
+Call log:
+  - navigating to ""http://viavitacafe.com/"", waiting until ""domcontentloaded""
+"
+http://lockhartlondon.com,FAILED,HTTP 522
+http://divinowinestudio.com,FAILED,HTTP 522
+http://ansaltd.com,FAILED,HTTP 409
+http://jenningsmillclub.com,BLOCKED,HTTP 403
+http://floraustralia.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://floraustralia.com.au/
+Call log:
+  - navigating to ""http://floraustralia.com.au/"", waiting until ""domcontentloaded""
+"
+http://justcleanz.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://justcleanz.com.au/
+Call log:
+  - navigating to ""http://justcleanz.com.au/"", waiting until ""domcontentloaded""
+"
+http://www.pitchforkrestaurant.com.au,BLOCKED,HTTP 403
+http://nicolospizzadenver.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nicolospizzadenver.com/
+Call log:
+  - navigating to ""http://nicolospizzadenver.com/"", waiting until ""domcontentloaded""
+"
+http://thelondonercr.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thelondonercr.com/
+Call log:
+  - navigating to ""http://thelondonercr.com/"", waiting until ""domcontentloaded""
+"
+http://bonosbarbq.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://bonosbarbq.com/
+Call log:
+  - navigating to ""http://bonosbarbq.com/"", waiting until ""domcontentloaded""
+"
+http://cafesunflower.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://cafesunflower.com/
+Call log:
+  - navigating to ""http://cafesunflower.com/"", waiting until ""domcontentloaded""
+"
+http://northendwinefoodfun.com,BLOCKED,HTTP 403
+http://saveferrishospitality.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://saveferrishospitality.com/
+Call log:
+  - navigating to ""http://saveferrishospitality.com/"", waiting until ""domcontentloaded""
+"
+http://isabelsnewhomes.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://isabelsnewhomes.com/
+Call log:
+  - navigating to ""http://isabelsnewhomes.com/"", waiting until ""domcontentloaded""
+"
+http://ristoranteotto.com,BLOCKED,HTTP 403
+http://ingoodcompanyhg.com,FAILED,HTTP 523
+http://thecreativebar.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://thecreativebar.com/
+Call log:
+  - navigating to ""http://thecreativebar.com/"", waiting until ""domcontentloaded""
+"
+http://comconnachtwhiskey.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://comconnachtwhiskey.com/
+Call log:
+  - navigating to ""http://comconnachtwhiskey.com/"", waiting until ""domcontentloaded""
+"
+http://baccospa.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://baccospa.com/
+Call log:
+  - navigating to ""http://baccospa.com/"", waiting until ""domcontentloaded""
+"
+http://sfcooking.com,FAILED,HTTP 404
+http://rosewoodcafe.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://rosewoodcafe.com/
+Call log:
+  - navigating to ""http://rosewoodcafe.com/"", waiting until ""domcontentloaded""
+"
+http://littlebeanscafe.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://littlebeanscafe.com/
+Call log:
+  - navigating to ""http://littlebeanscafe.com/"", waiting until ""domcontentloaded""
+"
+http://palermosdayton.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://palermosdayton.com/
+Call log:
+  - navigating to ""http://palermosdayton.com/"", waiting until ""domcontentloaded""
+"
+http://rusticroot.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://rusticroot.com/
+Call log:
+  - navigating to ""https://rusticroot.com/"", waiting until ""domcontentloaded""
+"
+http://towerbancorp.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://towerbancorp.com/
+Call log:
+  - navigating to ""http://towerbancorp.com/"", waiting until ""domcontentloaded""
+"
+http://mrschadwicksbakery.org,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mrschadwicksbakery.org/
+Call log:
+  - navigating to ""http://mrschadwicksbakery.org/"", waiting until ""domcontentloaded""
+"
+http://thejer2911.org,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thejer2911.org/
+Call log:
+  - navigating to ""http://thejer2911.org/"", waiting until ""domcontentloaded""
+"
+http://hibbshomes.com,FAILED,HTTP 520
+http://black-eyed-susan.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://black-eyed-susan.com/
+Call log:
+  - navigating to ""http://black-eyed-susan.com/"", waiting until ""domcontentloaded""
+"
+http://doubledaves.com,BLOCKED,HTTP 403
+http://bouldercreekrestaurantgroup.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bouldercreekrestaurantgroup.com/
+Call log:
+  - navigating to ""http://bouldercreekrestaurantgroup.com/"", waiting until ""domcontentloaded""
+"
+http://thesaladstoptexas.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thesaladstoptexas.com/
+Call log:
+  - navigating to ""http://thesaladstoptexas.com/"", waiting until ""domcontentloaded""
+"
+http://ensembleamorpha.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ensembleamorpha.com/
+Call log:
+  - navigating to ""http://ensembleamorpha.com/"", waiting until ""domcontentloaded""
+"
+http://onegirlcookies.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://onegirlcookies.com/
+Call log:
+  - navigating to ""http://onegirlcookies.com/"", waiting until ""domcontentloaded""
+"
+http://usepared.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://usepared.com/
+Call log:
+  - navigating to ""http://usepared.com/"", waiting until ""domcontentloaded""
+"
+http://ritasice.com,BLOCKED,HTTP 403
+http://thecounterburger.com,FAILED,HTTP 404
+http://quarksamericanbento.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://quarksamericanbento.com/
+Call log:
+  - navigating to ""http://quarksamericanbento.com/"", waiting until ""domcontentloaded""
+"
+http://californiasandwiches.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://californiasandwiches.com/
+Call log:
+  - navigating to ""http://californiasandwiches.com/"", waiting until ""domcontentloaded""
+"
+http://bigalsdelish.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bigalsdelish.com/
+Call log:
+  - navigating to ""http://bigalsdelish.com/"", waiting until ""domcontentloaded""
+"
+http://elbowroom.ca,FAILED,Page.content: Unable to retrieve content because the page is navigating and changing the content.
+http://berkshirerooms.co.uk,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://berkshirerooms.co.uk/
+Call log:
+  - navigating to ""http://berkshirerooms.co.uk/"", waiting until ""domcontentloaded""
+"
+http://advtvl.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://advtvl.com/
+Call log:
+  - navigating to ""http://advtvl.com/"", waiting until ""domcontentloaded""
+"
+http://yelp.com,BLOCKED,HTTP 403
+http://aroma.co.il,BLOCKED,HTTP 403
+http://pentexmanagement.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pentexmanagement.com/
+Call log:
+  - navigating to ""http://pentexmanagement.com/"", waiting until ""domcontentloaded""
+"
+http://restaurantrealty.com,BLOCKED,HTTP 401
+http://palmrv.com,BLOCKED,HTTP 403
+http://berkeleycaterersny.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://berkeleycaterersny.com/
+Call log:
+  - navigating to ""http://berkeleycaterersny.com/"", waiting until ""domcontentloaded""
+"
+http://goenkahospitaity.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://goenkahospitaity.com/
+Call log:
+  - navigating to ""http://goenkahospitaity.com/"", waiting until ""domcontentloaded""
+"
+http://buildaburgerbelfast.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://buildaburgerbelfast.com/
+Call log:
+  - navigating to ""http://buildaburgerbelfast.com/"", waiting until ""domcontentloaded""
+"
+http://victorypark.org,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://victorypark.org/
+Call log:
+  - navigating to ""https://victorypark.org/"", waiting until ""domcontentloaded""
+"
+http://johnsonspecialtypainters.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://johnsonspecialtypainters.com/
+Call log:
+  - navigating to ""http://johnsonspecialtypainters.com/"", waiting until ""domcontentloaded""
+"
+http://foodandbeverageconsult.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://foodandbeverageconsult.com/
+Call log:
+  - navigating to ""http://foodandbeverageconsult.com/"", waiting until ""domcontentloaded""
+"
+http://barquerestaurant.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://barquerestaurant.com.au/
+Call log:
+  - navigating to ""http://barquerestaurant.com.au/"", waiting until ""domcontentloaded""
+"
+http://sweetgrassmemphis.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sweetgrassmemphis.com/
+Call log:
+  - navigating to ""http://sweetgrassmemphis.com/"", waiting until ""domcontentloaded""
+"
+http://bigfinseafood.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bigfinseafood.com/
+Call log:
+  - navigating to ""http://bigfinseafood.com/"", waiting until ""domcontentloaded""
+"
+http://unilever.com,BLOCKED,HTTP 403
+http://ontheroxhouston.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ontheroxhouston.com/
+Call log:
+  - navigating to ""http://ontheroxhouston.com/"", waiting until ""domcontentloaded""
+"
+http://thevaranogroup.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://thevaranogroup.com/"", waiting until ""domcontentloaded""
+"
+http://lafactoriainteractiva.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lafactoriainteractiva.com/
+Call log:
+  - navigating to ""http://lafactoriainteractiva.com/"", waiting until ""domcontentloaded""
+"
+http://legendssportspub.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://legendssportspub.com/
+Call log:
+  - navigating to ""http://legendssportspub.com/"", waiting until ""domcontentloaded""
+"
+http://hema.nl,BLOCKED,HTTP 403
+http://mardonausa.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://mardonausa.com/"", waiting until ""domcontentloaded""
+"
+http://bbsbagels.net,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bbsbagels.net/
+Call log:
+  - navigating to ""http://bbsbagels.net/"", waiting until ""domcontentloaded""
+"
+http://twistedsistersknitting.com,FAILED,"Page.goto: net::ERR_ADDRESS_UNREACHABLE at http://twistedsistersknitting.com/
+Call log:
+  - navigating to ""http://twistedsistersknitting.com/"", waiting until ""domcontentloaded""
+"
+http://villagelockerroom.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://villagelockerroom.com/
+Call log:
+  - navigating to ""http://villagelockerroom.com/"", waiting until ""domcontentloaded""
+"
+http://bluechip.co.uk,BLOCKED,HTTP 403
+http://lepapillonpark.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://lepapillonpark.com/
+Call log:
+  - navigating to ""http://lepapillonpark.com/"", waiting until ""domcontentloaded""
+"
+http://restaurantlafolie.nl,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://restaurantlafolie.nl/
+Call log:
+  - navigating to ""http://restaurantlafolie.nl/"", waiting until ""domcontentloaded""
+"
+http://localrestaurantsinc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://localrestaurantsinc.com/
+Call log:
+  - navigating to ""http://localrestaurantsinc.com/"", waiting until ""domcontentloaded""
+"
+http://tenedorwinebar.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tenedorwinebar.com/
+Call log:
+  - navigating to ""http://tenedorwinebar.com/"", waiting until ""domcontentloaded""
+"
+http://distinctionmgmt.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://distinctionmgmt.com/
+Call log:
+  - navigating to ""http://distinctionmgmt.com/"", waiting until ""domcontentloaded""
+"
+http://creativerestaurantsolutions.com,BLOCKED,HTTP 403
+http://greenmoustachejuice.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://greenmoustachejuice.com/
+Call log:
+  - navigating to ""http://greenmoustachejuice.com/"", waiting until ""domcontentloaded""
+"
+http://cayards.com,BLOCKED,HTTP 403
+http://amici-cafe.com,BLOCKED,HTTP 403
+http://oya.com.au,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://oya.com.au/
+Call log:
+  - navigating to ""http://oya.com.au/"", waiting until ""domcontentloaded""
+"
+http://racinesrestaurant.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://racinesrestaurant.com/
+Call log:
+  - navigating to ""http://racinesrestaurant.com/"", waiting until ""domcontentloaded""
+"
+http://whiskeyfilms.com,BLOCKED,HTTP 403
+http://dillas.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://dillas.com/
+Call log:
+  - navigating to ""http://dillas.com/"", waiting until ""domcontentloaded""
+"
+http://bamboorockford.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bamboorockford.com/
+Call log:
+  - navigating to ""http://bamboorockford.com/"", waiting until ""domcontentloaded""
+"
+http://goldenspoonoc.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://goldenspoonoc.com/
+Call log:
+  - navigating to ""https://goldenspoonoc.com/"", waiting until ""domcontentloaded""
+"
+http://gambi.no,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gambi.no/
+Call log:
+  - navigating to ""http://gambi.no/"", waiting until ""domcontentloaded""
+"
+http://ramatishoes.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ramatishoes.com/
+Call log:
+  - navigating to ""http://ramatishoes.com/"", waiting until ""domcontentloaded""
+"
+http://thedukeandelephant.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thedukeandelephant.com/
+Call log:
+  - navigating to ""http://thedukeandelephant.com/"", waiting until ""domcontentloaded""
+"
+http://pearl-restaurant.com,FAILED,HTTP 404
+http://metrobeer.com,BLOCKED,HTTP 403
+http://distillery.com,BLOCKED,HTTP 403
+http://amarincorp.com,BLOCKED,HTTP 403
+http://eatatbi.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://eatatbi.com/
+Call log:
+  - navigating to ""http://eatatbi.com/"", waiting until ""domcontentloaded""
+"
+http://urbanasconstructora.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://urbanasconstructora.com/
+Call log:
+  - navigating to ""http://urbanasconstructora.com/"", waiting until ""domcontentloaded""
+"
+http://ronsservice.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://ronsservice.com/
+Call log:
+  - navigating to ""https://ronsservice.com/"", waiting until ""domcontentloaded""
+"
+http://jimchester.com,FAILED,HTTP 444
+http://mile23strategies.com,FAILED,HTTP 404
+http://fuelcafe.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://fuelcafe.com/
+Call log:
+  - navigating to ""http://fuelcafe.com/"", waiting until ""domcontentloaded""
+"
+http://qbcalaska.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://qbcalaska.com/
+Call log:
+  - navigating to ""http://qbcalaska.com/"", waiting until ""domcontentloaded""
+"
+http://wildgingerbeauty.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://wildgingerbeauty.com.au/
+Call log:
+  - navigating to ""http://wildgingerbeauty.com.au/"", waiting until ""domcontentloaded""
+"
+http://baxtermountaintavern.com,FAILED,HTTP 404
+http://linkedby.us,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://linkedby.us/
+Call log:
+  - navigating to ""http://linkedby.us/"", waiting until ""domcontentloaded""
+"
+http://submarina.com,BLOCKED,HTTP 403
+http://craveitrestaurants.com,FAILED,HTTP 404
+http://palomarconsulting.org,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://palomarconsulting.org/
+Call log:
+  - navigating to ""http://palomarconsulting.org/"", waiting until ""domcontentloaded""
+"
+http://silverspooncateringok.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://silverspooncateringok.com/"", waiting until ""domcontentloaded""
+"
+http://yum.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://yum.com/"", waiting until ""domcontentloaded""
+"
+http://redbarnme.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://redbarnme.com/
+Call log:
+  - navigating to ""http://redbarnme.com/"", waiting until ""domcontentloaded""
+"
+http://masondixon.net.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://masondixon.net.au/
+Call log:
+  - navigating to ""http://masondixon.net.au/"", waiting until ""domcontentloaded""
+"
+http://georgiospizza.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://georgiospizza.com/
+Call log:
+  - navigating to ""http://georgiospizza.com/"", waiting until ""domcontentloaded""
+"
+http://lookingglasshg.com,BLOCKED,HTTP 401
+http://apriori.com,BLOCKED,HTTP 403
+http://openeyeglobal.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://openeyeglobal.com/
+Call log:
+  - navigating to ""http://openeyeglobal.com/"", waiting until ""domcontentloaded""
+"
+http://capitaltacos.com,FAILED,"Page.goto: net::ERR_TOO_MANY_REDIRECTS at http://capitaltacos.com/
+Call log:
+  - navigating to ""http://capitaltacos.com/"", waiting until ""domcontentloaded""
+"
+http://simmergroup.com,FAILED,HTTP 404
+http://rumsoncc.org,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://rumsoncc.org/
+Call log:
+  - navigating to ""http://rumsoncc.org/"", waiting until ""domcontentloaded""
+"
+http://rockymountainbarleague.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://rockymountainbarleague.com/
+Call log:
+  - navigating to ""http://rockymountainbarleague.com/"", waiting until ""domcontentloaded""
+"
+http://glowbarldn.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://glowbarldn.com/
+Call log:
+  - navigating to ""http://glowbarldn.com/"", waiting until ""domcontentloaded""
+"
+http://tabushabu.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://tabushabu.com/
+Call log:
+  - navigating to ""http://tabushabu.com/"", waiting until ""domcontentloaded""
+"
+http://getarate.com,FAILED,HTTP 404
+http://revelwineclub.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://revelwineclub.com/
+Call log:
+  - navigating to ""http://revelwineclub.com/"", waiting until ""domcontentloaded""
+"
+http://eatatlunch.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://eatatlunch.com/
+Call log:
+  - navigating to ""http://eatatlunch.com/"", waiting until ""domcontentloaded""
+"
+http://petit-zinc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://petit-zinc.com/
+Call log:
+  - navigating to ""http://petit-zinc.com/"", waiting until ""domcontentloaded""
+"
+http://olivegroup.com,FAILED,HTTP 409
+http://davehume.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://davehume.com/
+Call log:
+  - navigating to ""http://davehume.com/"", waiting until ""domcontentloaded""
+"
+http://quattroconsulting.co.uk,BLOCKED,HTTP 401
+http://marobru.tv,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://marobru.tv/
+Call log:
+  - navigating to ""http://marobru.tv/"", waiting until ""domcontentloaded""
+"
+http://work.capital,FAILED,"Page.goto: net::ERR_SSL_PROTOCOL_ERROR at http://work.capital/
+Call log:
+  - navigating to ""http://work.capital/"", waiting until ""domcontentloaded""
+"
+http://onecareco.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://onecareco.com/"", waiting until ""domcontentloaded""
+"
+http://sipwinegroup.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://sipwinegroup.com/
+Call log:
+  - navigating to ""http://sipwinegroup.com/"", waiting until ""domcontentloaded""
+"
+http://shootersinfraser.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://shootersinfraser.com/
+Call log:
+  - navigating to ""http://shootersinfraser.com/"", waiting until ""domcontentloaded""
+"
+http://frenchpressroasters.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://frenchpressroasters.com/
+Call log:
+  - navigating to ""http://frenchpressroasters.com/"", waiting until ""domcontentloaded""
+"
+http://rockitbarandgrill.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://rockitbarandgrill.com/
+Call log:
+  - navigating to ""https://rockitbarandgrill.com/"", waiting until ""domcontentloaded""
+"
+http://thaichaiyorestaurant.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thaichaiyorestaurant.com.au/
+Call log:
+  - navigating to ""http://thaichaiyorestaurant.com.au/"", waiting until ""domcontentloaded""
+"
+http://alfieandhetty.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://alfieandhetty.com.au/
+Call log:
+  - navigating to ""http://alfieandhetty.com.au/"", waiting until ""domcontentloaded""
+"
+http://sghs.org,BLOCKED,HTTP 403
+http://scargocafe.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://scargocafe.com/
+Call log:
+  - navigating to ""http://scargocafe.com/"", waiting until ""domcontentloaded""
+"
+http://continuumrestoration.com,BLOCKED,HTTP 403
+http://preminsco.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://preminsco.com/
+Call log:
+  - navigating to ""http://preminsco.com/"", waiting until ""domcontentloaded""
+"
+http://scratchkitchen.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://scratchkitchen.com/
+Call log:
+  - navigating to ""http://scratchkitchen.com/"", waiting until ""domcontentloaded""
+"
+http://culinarydepotinc.com,BLOCKED,HTTP 403
+http://cocolunch.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://cocolunch.com/"", waiting until ""domcontentloaded""
+"
+http://squallysjuicebar.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://squallysjuicebar.com/
+Call log:
+  - navigating to ""http://squallysjuicebar.com/"", waiting until ""domcontentloaded""
+"
+http://next-gen-usa.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://next-gen-usa.com/
+Call log:
+  - navigating to ""http://next-gen-usa.com/"", waiting until ""domcontentloaded""
+"
+http://puppi.app,FAILED,"Page.goto: net::ERR_SSL_PROTOCOL_ERROR at http://puppi.app/
+Call log:
+  - navigating to ""http://puppi.app/"", waiting until ""domcontentloaded""
+"
+http://foumami.com,FAILED,"Page.goto: net::ERR_CONNECTION_RESET at https://foumami.com/
+Call log:
+  - navigating to ""https://foumami.com/"", waiting until ""domcontentloaded""
+"
+http://motel6.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://motel6.com/
+Call log:
+  - navigating to ""http://motel6.com/"", waiting until ""domcontentloaded""
+"
+http://cafebohemejh.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cafebohemejh.com/
+Call log:
+  - navigating to ""http://cafebohemejh.com/"", waiting until ""domcontentloaded""
+"
+http://scoopedcookiedoughbar.com,FAILED,HTTP 404
+http://sograte.com,BLOCKED,HTTP 403
+http://rustictavernlafayette.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://rustictavernlafayette.com/
+Call log:
+  - navigating to ""http://rustictavernlafayette.com/"", waiting until ""domcontentloaded""
+"
+http://unionoysterhouse.com,BLOCKED,HTTP 403
+http://rezdora.nyc,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://rezdora.nyc/"", waiting until ""domcontentloaded""
+"
+http://forthepeoplebooking.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://forthepeoplebooking.com/
+Call log:
+  - navigating to ""http://forthepeoplebooking.com/"", waiting until ""domcontentloaded""
+"
+http://wildrivergrille.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://wildrivergrille.com/"", waiting until ""domcontentloaded""
+"
+http://sheratonnorfolkwaterside.com,BLOCKED,HTTP 403
+http://thetastingroomcompany.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thetastingroomcompany.com/
+Call log:
+  - navigating to ""http://thetastingroomcompany.com/"", waiting until ""domcontentloaded""
+"
+http://thaiexpress.com.sg,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://thaiexpress.com.sg/
+Call log:
+  - navigating to ""http://thaiexpress.com.sg/"", waiting until ""domcontentloaded""
+"
+http://paramountfinefoods.com,BLOCKED,HTTP 403
+http://cascadeseniorliving.com,FAILED,"Page.goto: net::ERR_CONNECTION_RESET at https://cascadeseniorliving.com/
+Call log:
+  - navigating to ""https://cascadeseniorliving.com/"", waiting until ""domcontentloaded""
+"
+http://sfilatinonyc.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://sfilatinonyc.com/"", waiting until ""domcontentloaded""
+"
+http://snowlabco.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://snowlabco.com/"", waiting until ""domcontentloaded""
+"
+http://chefcarmengonzalez.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://chefcarmengonzalez.com/
+Call log:
+  - navigating to ""http://chefcarmengonzalez.com/"", waiting until ""domcontentloaded""
+"
+http://bbqwest.com,BLOCKED,HTTP 403
+http://inchesaweigh.com,BLOCKED,HTTP 401
+http://powerlesspl.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://powerlesspl.com.au/
+Call log:
+  - navigating to ""http://powerlesspl.com.au/"", waiting until ""domcontentloaded""
+"
+http://bauer-media.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://bauer-media.com.au/
+Call log:
+  - navigating to ""http://bauer-media.com.au/"", waiting until ""domcontentloaded""
+"
+http://peculiarslurp.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://peculiarslurp.com/
+Call log:
+  - navigating to ""http://peculiarslurp.com/"", waiting until ""domcontentloaded""
+"
+http://shootersriversideca.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://shootersriversideca.com/
+Call log:
+  - navigating to ""http://shootersriversideca.com/"", waiting until ""domcontentloaded""
+"
+http://westwarddough.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://westwarddough.com/
+Call log:
+  - navigating to ""http://westwarddough.com/"", waiting until ""domcontentloaded""
+"
+http://blackwatergrille.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://blackwatergrille.com/
+Call log:
+  - navigating to ""http://blackwatergrille.com/"", waiting until ""domcontentloaded""
+"
+http://blueskycafe-nampa.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://blueskycafe-nampa.com/
+Call log:
+  - navigating to ""http://blueskycafe-nampa.com/"", waiting until ""domcontentloaded""
+"
+http://galleygrp.com,FAILED,HTTP 404
+http://visionhyundaihenrietta.com,BLOCKED,HTTP 403
+http://buenoysano.com,BLOCKED,HTTP 403
+http://easysonline.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://easysonline.com/
+Call log:
+  - navigating to ""http://easysonline.com/"", waiting until ""domcontentloaded""
+"
+http://leyacawilliamsburg.com,BLOCKED,HTTP 403
+http://cheeburger.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://cheeburger.com/
+Call log:
+  - navigating to ""https://cheeburger.com/"", waiting until ""domcontentloaded""
+"
+http://veromealkits.com,FAILED,HTTP 409
+http://abbey.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://abbey.com/
+Call log:
+  - navigating to ""http://abbey.com/"", waiting until ""domcontentloaded""
+"
+http://pizzahut.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://pizzahut.com/
+Call log:
+  - navigating to ""http://pizzahut.com/"", waiting until ""domcontentloaded""
+"
+http://shanesnashville.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://shanesnashville.com/
+Call log:
+  - navigating to ""http://shanesnashville.com/"", waiting until ""domcontentloaded""
+"
+http://cajunxpress.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://cajunxpress.com/"", waiting until ""domcontentloaded""
+"
+http://redcrowd.in,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://redcrowd.in/
+Call log:
+  - navigating to ""http://redcrowd.in/"", waiting until ""domcontentloaded""
+"
+http://freshrestaurants.com,FAILED,HTTP 500
+http://orionminer.com,FAILED,HTTP 404
+http://macray.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://macray.com/
+Call log:
+  - navigating to ""http://macray.com/"", waiting until ""domcontentloaded""
+"
+http://barbarstudio.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://barbarstudio.com/
+Call log:
+  - navigating to ""http://barbarstudio.com/"", waiting until ""domcontentloaded""
+"
+http://carpenterbuildings.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://carpenterbuildings.com/
+Call log:
+  - navigating to ""http://carpenterbuildings.com/"", waiting until ""domcontentloaded""
+"
+http://theundergroundchicago.com,FAILED,HTTP 404
+http://summitrestaurant.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://summitrestaurant.com.au/
+Call log:
+  - navigating to ""http://summitrestaurant.com.au/"", waiting until ""domcontentloaded""
+"
+http://alibi.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at http://alibi.com/
+Call log:
+  - navigating to ""http://alibi.com/"", waiting until ""domcontentloaded""
+"
+http://burgerrepublichydepark.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://burgerrepublichydepark.com.au/
+Call log:
+  - navigating to ""http://burgerrepublichydepark.com.au/"", waiting until ""domcontentloaded""
+"
+http://levrestaurantgroup.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://levrestaurantgroup.com/
+Call log:
+  - navigating to ""https://levrestaurantgroup.com/"", waiting until ""domcontentloaded""
+"
+http://toddenglish.com,FAILED,HTTP 409
+http://littlegiant.co.nz,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://littlegiant.co.nz/
+Call log:
+  - navigating to ""http://littlegiant.co.nz/"", waiting until ""domcontentloaded""
+"
+http://jerrysdeli.net,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://jerrysdeli.net/
+Call log:
+  - navigating to ""http://jerrysdeli.net/"", waiting until ""domcontentloaded""
+"
+http://hiltonneworleansriverside.com,FAILED,"Page.goto: net::ERR_CONNECTION_REFUSED at https://hiltonneworleansriverside.com/
+Call log:
+  - navigating to ""https://hiltonneworleansriverside.com/"", waiting until ""domcontentloaded""
+"
+http://curtisequipment.com,BLOCKED,HTTP 403
+http://teakwoodstavern.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://teakwoodstavern.com/
+Call log:
+  - navigating to ""http://teakwoodstavern.com/"", waiting until ""domcontentloaded""
+"
+http://substack.com,BLOCKED,HTTP 403
+http://thechefdriven.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://thechefdriven.com/
+Call log:
+  - navigating to ""http://thechefdriven.com/"", waiting until ""domcontentloaded""
+"
+http://littledetails.net,FAILED,HTTP 404
+http://nyporcelain.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nyporcelain.com/
+Call log:
+  - navigating to ""http://nyporcelain.com/"", waiting until ""domcontentloaded""
+"
+http://whv.org,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://whv.org/
+Call log:
+  - navigating to ""http://whv.org/"", waiting until ""domcontentloaded""
+"
+http://lasala.co.uk,BLOCKED,HTTP 403
+http://barbakers.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://barbakers.com/
+Call log:
+  - navigating to ""http://barbakers.com/"", waiting until ""domcontentloaded""
+"
+http://digitalstoryagency.com,BLOCKED,HTTP 403
+http://drascases.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://drascases.com/
+Call log:
+  - navigating to ""http://drascases.com/"", waiting until ""domcontentloaded""
+"
+http://leewesley.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://leewesley.com/
+Call log:
+  - navigating to ""http://leewesley.com/"", waiting until ""domcontentloaded""
+"
+http://patataskitchen.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://patataskitchen.com/
+Call log:
+  - navigating to ""http://patataskitchen.com/"", waiting until ""domcontentloaded""
+"
+http://goumbria.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://goumbria.com/
+Call log:
+  - navigating to ""http://goumbria.com/"", waiting until ""domcontentloaded""
+"
+http://onaroll-uk.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://onaroll-uk.com/
+Call log:
+  - navigating to ""http://onaroll-uk.com/"", waiting until ""domcontentloaded""
+"
+http://stellascoffeeaz.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://stellascoffeeaz.com/
+Call log:
+  - navigating to ""http://stellascoffeeaz.com/"", waiting until ""domcontentloaded""
+"
+http://romeospizza.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://romeospizza.com/
+Call log:
+  - navigating to ""http://romeospizza.com/"", waiting until ""domcontentloaded""
+"
+http://1818chophouse.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://1818chophouse.com/
+Call log:
+  - navigating to ""http://1818chophouse.com/"", waiting until ""domcontentloaded""
+"
+http://heritagehospitalitymanagement.com,FAILED,"Page.goto: net::ERR_CONNECTION_CLOSED at https://heritagehospitalitymanagement.com/
+Call log:
+  - navigating to ""https://heritagehospitalitymanagement.com/"", waiting until ""domcontentloaded""
+"
+http://soy.ms,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://soy.ms/
+Call log:
+  - navigating to ""http://soy.ms/"", waiting until ""domcontentloaded""
+"
+http://gharnikarmenian.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://gharnikarmenian.com/
+Call log:
+  - navigating to ""http://gharnikarmenian.com/"", waiting until ""domcontentloaded""
+"
+http://r6socialaccounts2.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://r6socialaccounts2.com/
+Call log:
+  - navigating to ""http://r6socialaccounts2.com/"", waiting until ""domcontentloaded""
+"
+http://thegardeners.nl,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://thegardeners.nl/"", waiting until ""domcontentloaded""
+"
+http://pimenton.ca,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://pimenton.ca/
+Call log:
+  - navigating to ""http://pimenton.ca/"", waiting until ""domcontentloaded""
+"
+http://subwaydanmark.dk,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://subwaydanmark.dk/"", waiting until ""domcontentloaded""
+"
+http://msventures.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://msventures.com/
+Call log:
+  - navigating to ""http://msventures.com/"", waiting until ""domcontentloaded""
+"
+http://grillhousebar.com,BLOCKED,HTTP 403
+http://chiilproductions.com,FAILED,"Page.goto: net::ERR_CONNECTION_RESET at https://chiilproductions.com/
+Call log:
+  - navigating to ""https://chiilproductions.com/"", waiting until ""domcontentloaded""
+"
+http://calihancatering.com,FAILED,HTTP 404
+http://paradisetropicalrestaurant.com,BLOCKED,HTTP 403
+http://mgmgrand.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://mgmgrand.com/
+Call log:
+  - navigating to ""http://mgmgrand.com/"", waiting until ""domcontentloaded""
+"
+http://50eggsinc.com,BLOCKED,HTTP 403
+http://millennialenergy.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://millennialenergy.com/
+Call log:
+  - navigating to ""http://millennialenergy.com/"", waiting until ""domcontentloaded""
+"
+http://mezzalunadining.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://mezzalunadining.com/
+Call log:
+  - navigating to ""http://mezzalunadining.com/"", waiting until ""domcontentloaded""
+"
+http://sofresh.ro,FAILED,HTTP 404
+http://nespresso.com,FAILED,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at http://nespresso.com/
+Call log:
+  - navigating to ""http://nespresso.com/"", waiting until ""domcontentloaded""
+"
+http://cellwrite.com,BLOCKED,HTTP 403
+http://eating-inn.co.uk,FAILED,HTTP 404
+http://mexnthecity.com,BLOCKED,HTTP 401
+http://plazainn.net,FAILED,HTTP 444
+http://ctsnj.org,FAILED,HTTP 404
+http://xpresspizzagrill.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://xpresspizzagrill.com/
+Call log:
+  - navigating to ""http://xpresspizzagrill.com/"", waiting until ""domcontentloaded""
+"
+http://primesourcefse.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://primesourcefse.com/"", waiting until ""domcontentloaded""
+"
+http://lascoenterprises.com,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://lascoenterprises.com/"", waiting until ""domcontentloaded""
+"
+http://desora.co,FAILED,HTTP 521
+http://rpmenvironmental.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://rpmenvironmental.com/
+Call log:
+  - navigating to ""http://rpmenvironmental.com/"", waiting until ""domcontentloaded""
+"
+http://chavasmexican.com,BLOCKED,HTTP 403
+http://lemoorestaurant.com,FAILED,"Page.goto: net::ERR_EMPTY_RESPONSE at http://lemoorestaurant.com/
+Call log:
+  - navigating to ""http://lemoorestaurant.com/"", waiting until ""domcontentloaded""
+"
+http://liquiteria.com,FAILED,HTTP 522
+http://nostrapizzagandia.es,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://nostrapizzagandia.es/
+Call log:
+  - navigating to ""http://nostrapizzagandia.es/"", waiting until ""domcontentloaded""
+"
+http://sw-spirits.com,BLOCKED,HTTP 403
+http://zza-pizza.com,FAILED,HTTP 502
+http://zenjp.com.au,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://zenjp.com.au/
+Call log:
+  - navigating to ""http://zenjp.com.au/"", waiting until ""domcontentloaded""
+"
+http://sandstonegrillhouse.com,FAILED,"Page.goto: net::ERR_SSL_PROTOCOL_ERROR at http://sandstonegrillhouse.com/
+Call log:
+  - navigating to ""http://sandstonegrillhouse.com/"", waiting until ""domcontentloaded""
+"
+http://tasteofindiaaa.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://tasteofindiaaa.com/
+Call log:
+  - navigating to ""http://tasteofindiaaa.com/"", waiting until ""domcontentloaded""
+"
+http://solerainc.com,FAILED,"Page.goto: net::ERR_NAME_NOT_RESOLVED at http://solerainc.com/
+Call log:
+  - navigating to ""http://solerainc.com/"", waiting until ""domcontentloaded""
+"
+http://thepulp.ca,FAILED,"Timeout: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to ""http://thepulp.ca/"", waiting until ""domcontentloaded""
 "
